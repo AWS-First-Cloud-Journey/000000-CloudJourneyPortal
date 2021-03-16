@@ -1,0 +1,72 @@
++++
+title = "Hành trình đầu tiên lên Mây"
+date = 2020-04-18T00:38:32+07:00
+weight = 1 
+chapter = false
++++
+
+# Hành trình đầu tiên lên Mây
+
+![CloudJourney](/images/Cloud-Journey-1.png?width=40pc)
+
+Xin chào các bạn, cám ơn các bạn đã quan tâm tới việc tìm hiểu công nghệ điện toán đám mây của Amazon Web Services. Chúng ta sẽ cùng nhau khám phá và trải nghiệm những công nghệ 
+và dịch vụ thú vị, thử trải nghiệm việc dịch chuyển các ứng dụng lên nền tảng điện toán đám mây và áp dụng nhưng phương pháp thực hành tốt nhất để cải tiến hệ thống.
+
+Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết bằng hình ảnh, nếu có trục trặc nào các bạn có thể liên hệ nhóm AWS Study Group để được hỗ trợ nhé.
+
+#### **Nội dung**
+
++ [**Khám phá các dịch vụ AWS**](1-explore/)
+  - [Tạo mới **Tài khoản AWS**](https://000001.awsstudygroup.com/vi/)
+  - [Quản lý mức chi phí sử dụng trên AWS với **AWS Budgets**](https://000007.awsstudygroup.com/vi/)
+  - [Tìm hiểu về dịch vụ hỗ trợ **AWS Support**](https://000009.awsstudygroup.com/vi/)
+  - [Quản trị quyền truy cập với _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com/vi/)
+  - [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
+  - [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
+  - [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
+  - [Tự động mở rộng qui mô ứng dụng với **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com/vi/)
+  - [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)
+  - [Thiết lập hệ thống DNS hybrid tích hợp giữa môi trường loca và Amazon VPC với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
+  - [Sử dụng AWS CLI trên các _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com/vi/)
+
+  ---
++ [**Dịch chuyển lên AWS**](2-migrate/)
+  - [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
+  - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
+
+  ---
++ [**Tối ưu hệ thống trên AWS**](3-optimize/)
+
+  - **Vận hành**
+    + [Bật tắt máy chủ tự động và nhắn tin qua Slack với **AWS Lambda**](https://000022.awsstudygroup.com/vi/)
+    + [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch** và **Grafana**](https://000029.awsstudygroup.com/vi/)
+    + [Quản lý tài nguyên theo nhóm bằng **Tag** và **Resouce Groups**](https://000027.awsstudygroup.com/vi/)
+    + [Quản lý truy cập dịch vụ **EC2** bằng **Tag** thông qua **IAM**](https://000028.awsstudygroup.com/vi/)
+    + [Quản lý dịch vụ và tự động hóa tác vụ sử dụng **AWS System Manager**](https://000031.awsstudygroup.com/vi/)
+    + [Khởi tạo Hạ tầng dưới dạng Code với **AWS CloudFormation**](https://000037.awsstudygroup.com/vi/)
+
+  - **Bảo mật**
+    + [Thiết lập _Single Sign-On_ (**Amazon SSO**) cho Organization](https://000012.awsstudygroup.com/vi/)
+    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
+    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)
+    + [Giới hạn Quyền của User với **IAM Permission Boundary**](https://000030.awsstudygroup.com/vi/)
+    + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
+
+  - **Độ tin cậy**
+    + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
+    + [Liên kết các _Virtual Private Cloud (VPC)_ với **VPC Peering** ](https://000019.awsstudygroup.com/vi/)
+    + [Quản lý tập trung các kết nối với **AWS Transit Gateway**](https://000020.awsstudygroup.com/vi/)
+    
+  - **Hiệu năng**
+    + [Triển khai Ứng dụng với **Docker**](https://000015.awsstudygroup.com/vi/)
+    + [Triển khai Ứng dụng lên _Amazon Elastic Container Service_ (**Amazon ECS**)](https://000016.awsstudygroup.com/vi/)
+    + [Triển khai Ứng dụng với **AWS CodePipeline**](https://000017.awsstudygroup.com/vi/)
+    + [Tự động hóa Triển khai Ứng dụng **AWS CodePipeline**](https://000023.awsstudygroup.com/vi/)
+    + [Lưu trữ dữ liệu không giới hạn trên AWS với **File Storage Gateway**](https://000024.awsstudygroup.com/vi/)
+    + [Triển khai Kho lưu trữ chung cho Windows sử dụng **FSx**](https://000025.awsstudygroup.com/vi/)
+    + [Xây dựng **Data lake** trên AWS](https://000035.awsstudygroup.com/vi/)
+    + [Kiến trúc nâng cao với Amazon DynamoDB](https://000039.awsstudygroup.com/vi/)
+
+  - **Tối ưu chi phí**
+    + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
+    + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)

@@ -1,0 +1,25 @@
++++
+title = "Khám phá các dịch vụ AWS"
+date = 2020-04-18T00:38:32+07:00
+weight = 1
+chapter = false
+pre = "<b>1. </b>"
++++
+
+
+Ở bước đầu tiên, chúng ta sẽ cùng nhau tìm hiểu cách thức khởi tạo cũng như sử dụng các dịch vụ trên nền tảng của AWS. Các bài thực hành được xếp theo thứ tự có liên quan tới nhau, 
+nếu bạn mới làm quen với điện toán đám mây, các bạn hãy làm theo thứ tự nhé.
+
+#### Nội dung
+
+- [Tạo mới **Tài khoản AWS**](https://000001.awsstudygroup.com/vi/)
+- [Quản lý mức chi phí sử dụng trên AWS với **AWS Budgets**](https://000007.awsstudygroup.com/vi/)
+- [Tìm hiểu về dịch vụ hỗ trợ **AWS Support**](https://000009.awsstudygroup.com/vi/)
+- [Quản trị quyền truy cập với _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com/vi/)
+- [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
+- [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
+- [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
+- [Tự động mở rộng qui mô ứng dụng với **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com/vi/)
+- [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)]
+- [Thiết lập hệ thống DNS hybrid tích hợp giữa _môi trường Local_ và _Amazon VPC_ với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
+- [Sử dụng **AWS CLI** trên các _Amazon EC2 (Windows/Ubuntu)_](https://000011.awsstudygroup.com/vi/)
