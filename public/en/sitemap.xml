@@ -63,6 +63,21 @@
   </url>
   
   <url>
+    <loc>/4-modernize/</loc>
+    <lastmod>2020-04-18T00:38:32+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/4-modernize/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/4-modernize/"
+                />
+  </url>
+  
+  <url>
     <loc>/categories/</loc>
     <xhtml:link
                 rel="alternate"

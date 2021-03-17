@@ -71,3 +71,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
     + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
     + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
+  ---
++ [**Hiện đại hóa ứng dụng trên AWS**](4-mordenize/)
+  - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
+  - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
