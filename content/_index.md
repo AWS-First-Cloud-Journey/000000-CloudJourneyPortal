@@ -33,7 +33,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
 + [**Dịch chuyển lên AWS**](2-migrate/)
   - [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
   - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
-
+  - [Dịch chuyển CSDL với **AWS DMS và SCT **](https://000043.awsstudygroup.com/vi/)
   ---
 + [**Tối ưu hệ thống trên AWS**](3-optimize/)
 
