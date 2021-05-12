@@ -11,4 +11,6 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 #### **Nội dung**
 - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
 - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
+- [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
+
     

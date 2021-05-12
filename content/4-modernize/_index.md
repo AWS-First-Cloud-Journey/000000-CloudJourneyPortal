@@ -1,5 +1,5 @@
 +++
-title = "Hiện đại hóa ứng dụng "
+title = "Hiện đại hóa ứng dụng"
 date = 2020-04-18T00:38:32+07:00
 weight = 4
 chapter = false
@@ -11,3 +11,6 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 #### **Nội dung**
 - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
 - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
+- [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
+
+    
