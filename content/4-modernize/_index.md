@@ -12,5 +12,9 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
 - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
 - [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
+- [Cơ cấu lại dữ liệu và quy trình làm việc](https://000053.awsstudygroup.com/vi/)
+- [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
+- [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
+- [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
 
     

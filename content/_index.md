@@ -26,14 +26,14 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
   - [Tự động mở rộng qui mô ứng dụng với **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com/vi/)
   - [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)
-  - [Thiết lập hệ thống DNS hybrid tích hợp giữa môi trường loca và Amazon VPC với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
+  - [Thiết lập hệ thống DNS hybrid tích hợp giữa môi trường local và Amazon VPC với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
   - [Sử dụng AWS CLI trên các _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com/vi/)
 
   ---
 + [**Dịch chuyển lên AWS**](2-migrate/)
   - [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
   - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
-  - [Dịch chuyển CSDL với **AWS DMS và SCT **](https://000043.awsstudygroup.com/vi/)
+  - [Dịch chuyển CSDL với _AWS Database Migration Service_ (**DMS**) và _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com/vi/)
   ---
 + [**Tối ưu hệ thống trên AWS**](3-optimize/)
 
@@ -76,3 +76,11 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
   - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
   - [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
+  - [Cơ cấu lại dữ liệu và quy trình làm việc](https://000053.awsstudygroup.com/vi/)
+  - [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
+  - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
+  - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
+---
++ [**Các dịch vụ về Container trên AWS**](5-container/)
+  - [Bắt đầu với Amazon **EKS**](https://000126.awsstudygroup.com/vi/)
+  - [CI/CD với CodePipeline](https://000152.awsstudygroup.com/vi/)
