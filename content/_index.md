@@ -47,11 +47,12 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
 
   - **Bảo mật**
     + [Thiết lập _Single Sign-On_ (**Amazon SSO**) cho Organization](https://000012.awsstudygroup.com/vi/)
-    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
-    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)
     + [Giới hạn Quyền của User với **IAM Permission Boundary**](https://000030.awsstudygroup.com/vi/)
+    + [Giới hạn chuyển Role theo Condition](https://000044.awsstudygroup.com/vi/)
+    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
+    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
     + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
-
+  
   - **Độ tin cậy**
     + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
     + [Liên kết các _Virtual Private Cloud (VPC)_ với **VPC Peering** ](https://000019.awsstudygroup.com/vi/)

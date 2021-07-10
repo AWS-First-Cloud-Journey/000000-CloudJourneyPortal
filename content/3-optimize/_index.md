@@ -21,9 +21,10 @@ Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ c
     ---
   - **Bảo mật**
     + [Thiết lập _Single Sign-On_ (**Amazon SSO**) cho Organization](https://000012.awsstudygroup.com/vi/)
-    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
-    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)
     + [Giới hạn Quyền của User với **IAM Permission Boundary**](https://000030.awsstudygroup.com/vi/)
+    + [Giới hạn chuyển Role theo Condition](https://000044.awsstudygroup.com/vi/)
+    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
+    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
     + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
     
     ---
@@ -48,3 +49,4 @@ Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ c
     + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
     + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
     + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
+    
