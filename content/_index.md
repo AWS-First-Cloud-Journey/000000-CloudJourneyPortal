@@ -84,5 +84,6 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
 ---
 + [**Các dịch vụ về Container trên AWS**](5-container/)
+  - [Bắt đầu với Amazon Lightsail Container (**Amazon Lightsail**)](https://000046.awsstudygroup.com/vi/)
   - [Bắt đầu với Amazon **EKS**](https://000126.awsstudygroup.com/vi/)
   - [CI/CD với CodePipeline](https://000152.awsstudygroup.com/vi/)
