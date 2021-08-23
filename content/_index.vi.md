@@ -87,6 +87,11 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Bắt đầu với Amazon Lightsail Container (**Amazon Lightsail**)](https://000046.awsstudygroup.com/vi/)
   - [Bắt đầu với Amazon **EKS**](https://000126.awsstudygroup.com/vi/)
   - [CI/CD với CodePipeline](https://000152.awsstudygroup.com/vi/)
+
 ---
-+ [**Các dịch vụ về AI/ML trên AWS**](6-aimlservice/)
++ [**Các dịch vụ về Data Analytics trên AWS**](6-dataandanalytic/)
+  - [Xây dựng Datalake với dữ liệu của bạn ](https://000070.awsstudygroup.com/vi/)
+
+---
++ [**Các dịch vụ về AI/ML trên AWS**](7-aimlservice/)
   - [Bắt đầu với Amazon SageMaker](https://000200.awsstudygroup.com/vi/)
