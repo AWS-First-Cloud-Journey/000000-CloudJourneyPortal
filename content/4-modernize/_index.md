@@ -16,5 +16,5 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 - [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
 - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
 - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
-
+- [Bắt đầu với AWS Step Functions](https://000047.awsstudygroup.com/vi/)
     
