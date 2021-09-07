@@ -23,7 +23,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Quản trị quyền truy cập với _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com/vi/)
   - [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
   - [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
-  - [Cấp quyền cho ứng dụng truy cập dịch vụ AWS thông qua IAM Role _ (**AWS IAM**)](https://000048.awsstudygroup.com/vi/)
+  - [Cấp quyền cho ứng dụng truy cập dịch vụ AWS thông qua **IAM Role** (**AWS IAM**)](https://000048.awsstudygroup.com/vi/)
   - [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
   - [Tối ưu chi phí tính toán với _Amazon Lightsail_  (**Amazon Lightsail**)](https://000045.awsstudygroup.com/vi/)
   - [Tự động mở rộng qui mô ứng dụng với **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com/vi/)
