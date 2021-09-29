@@ -9,4 +9,6 @@ pre = "<b>6. </b>"
 Trong phần này, chúng ta sẽ bắt đầu làm việc chi tiết hơn với các dịch vụ về Data & Analytics trên AWS
 
 #### **Nội dung**
-- [Xây dựng Datalake với dữ liệu của bạn ](https://000070.awsstudygroup.com/vi/)
+
+- [Xây dựng Datalake với dữ liệu của bạn](https://000070.awsstudygroup.com/vi/)
+- [Các dịch vụ phân tích dữ liệu trên AWS](https://000072.awsstudygroup.com/vi/)
