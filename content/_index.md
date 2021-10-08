@@ -96,6 +96,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
 + [**Các dịch vụ về Data Analytics trên AWS**](6-dataandanalytic/)
   - [Xây dựng Datalake với dữ liệu của bạn ](https://000070.awsstudygroup.com/vi/)
   - [Các dịch vụ phân tích dữ liệu trên AWS](https://000072.awsstudygroup.com/vi/)
+  - [Bắt đầu với Amazon QuickSight](https://000073.awsstudygroup.com/vi/)
 ---
 + [**Các dịch vụ về AI/ML trên AWS**](7-aimlservice/)
   - [Bắt đầu với Amazon SageMaker](https://000200.awsstudygroup.com/vi/)
