@@ -16,6 +16,7 @@ Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ c
     + [Quản lý tài nguyên theo nhóm bằng **Tag** và **Resouce Groups**](https://000027.awsstudygroup.com/vi/)
     + [Quản lý truy cập dịch vụ _EC2_ bằng **Tag** thông qua **IAM**](https://000028.awsstudygroup.com/vi/)
     + [Quản lý dịch vụ và tự động hóa tác vụ sử dụng **AWS System Manager**](https://000031.awsstudygroup.com/vi/)
+    + [Làm việc với **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com/vi/)
     + [Khởi tạo Hạ tầng dưới dạng Code với **AWS CloudFormation**](https://000037.awsstudygroup.com/vi/)
 
     ---

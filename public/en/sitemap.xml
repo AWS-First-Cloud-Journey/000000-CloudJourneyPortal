@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>/</loc>
     <lastmod>2020-04-18T00:38:32+07:00</lastmod>
@@ -15,9 +14,7 @@
                 hreflang="en"
                 href="/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/1-explore/</loc>
     <lastmod>2020-04-18T00:38:32+07:00</lastmod>
     <xhtml:link
@@ -30,9 +27,7 @@
                 hreflang="en"
                 href="/1-explore/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/2-migrate/</loc>
     <lastmod>2020-04-18T00:38:32+07:00</lastmod>
     <xhtml:link
@@ -45,9 +40,7 @@
                 hreflang="en"
                 href="/2-migrate/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/3-optimize/</loc>
     <lastmod>2020-04-18T00:38:32+07:00</lastmod>
     <xhtml:link
@@ -60,9 +53,7 @@
                 hreflang="en"
                 href="/3-optimize/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/4-modernize/</loc>
     <lastmod>2020-04-18T00:38:32+07:00</lastmod>
     <xhtml:link
@@ -75,9 +66,7 @@
                 hreflang="en"
                 href="/4-modernize/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/5-container/</loc>
     <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
@@ -90,9 +79,7 @@
                 hreflang="en"
                 href="/5-container/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/6-dataandanalytic/</loc>
     <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
@@ -105,9 +92,7 @@
                 hreflang="en"
                 href="/6-dataandanalytic/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/7-aimlservice/</loc>
     <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
@@ -120,9 +105,7 @@
                 hreflang="en"
                 href="/7-aimlservice/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/</loc>
     <xhtml:link
                 rel="alternate"
@@ -134,9 +117,7 @@
                 hreflang="en"
                 href="/categories/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/</loc>
     <xhtml:link
                 rel="alternate"
@@ -149,5 +130,4 @@
                 href="/tags/"
                 />
   </url>
-  
 </urlset>

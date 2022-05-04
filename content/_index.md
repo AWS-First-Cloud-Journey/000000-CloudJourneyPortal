@@ -24,7 +24,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
   - [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
   - [Cấp quyền cho ứng dụng truy cập dịch vụ AWS thông qua **IAM Role** (**AWS IAM**)](https://000048.awsstudygroup.com/vi/)
-  - [Sử dụng Cloud IDE trên trình duyệt với **AWS Cloud9**)](https://000049.awsstudygroup.com/vi/)
+  - [Sử dụng Cloud IDE trên trình duyệt với **AWS Cloud9**](https://000049.awsstudygroup.com/vi/)
   - [Hosting static website với **Amazon S3**](https://000057.awsstudygroup.com/vi/)
   - [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
   - [Tối ưu chi phí tính toán với _Amazon Lightsail_  (**Amazon Lightsail**)](https://000045.awsstudygroup.com/vi/)
@@ -47,6 +47,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Quản lý tài nguyên theo nhóm bằng **Tag** và **Resouce Groups**](https://000027.awsstudygroup.com/vi/)
     + [Quản lý truy cập dịch vụ **EC2** bằng **Tag** thông qua **IAM**](https://000028.awsstudygroup.com/vi/)
     + [Quản lý dịch vụ và tự động hóa tác vụ sử dụng **AWS System Manager**](https://000031.awsstudygroup.com/vi/)
+    + [Làm việc với **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com/vi/)
     + [Khởi tạo Hạ tầng dưới dạng Code với **AWS CloudFormation**](https://000037.awsstudygroup.com/vi/)
 
   - **Bảo mật**
