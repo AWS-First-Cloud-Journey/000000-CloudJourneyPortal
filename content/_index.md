@@ -91,6 +91,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Bắt đầu với Amazon Lightsail Container (**Amazon Lightsail**)](https://000046.awsstudygroup.com/vi/)
   - [Bắt đầu với Amazon **EKS**](https://000126.awsstudygroup.com/vi/)
   - [CI/CD với CodePipeline](https://000152.awsstudygroup.com/vi/)
+  - [Monolith to Microservices với Docker và AWS Fargate](https://000067.awsstudygroup.com/vi/)
   - [CI/CD trên EKS với CodePipeline và GitHub](https://000062.awsstudygroup.com/vi/)
 
 ---
