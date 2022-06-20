@@ -18,7 +18,7 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
 + [**Explore AWS Services**](1-explore/)
   - [Create new **AWS Account**](https://000001.awsstudygroup.com)
   - [Manage usage costs on AWS with **AWS Budgets**](https://000007.awsstudygroup.com)
-  - [Learn about support services **AWS Support**](https://000009.awsstudygroup.com)
+  - [Request support with **AWS Support**](https://000009.awsstudygroup.com)
   - [Manage access with _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com)
   - [Deploy network infrastructure with Amazon Virtual Private Cloud (**Amazon VPC**)](https://000003.awsstudygroup.com)
   - [Getting Started and Deploying Applications on _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com)

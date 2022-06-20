@@ -13,7 +13,7 @@ If you are new to cloud computing, please do it in order.
 
 - [Create new **AWS Account**](https://000001.awsstudygroup.com)
 - [Manage usage costs on AWS with **AWS Budgets**](https://000007.awsstudygroup.com)
-- [Learn about support services **AWS Support**](https://000009.awsstudygroup.com)
+- [Request support with **AWS Support**](https://000009.awsstudygroup.com)
 - [Access Management with AWS Identity and Access Management (**AWS IAM**)](https://000002.awsstudygroup.com)
 - [Deploy network infrastructure with _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com)
 - [Getting Started and Deploying Applications on _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com)

@@ -16,10 +16,10 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
 
 #### **Nội dung**
 
-+ [**Khám phá các dịch vụ AWS**](1-explore/)
++ [**Khám phá dịch vụ AWS**](1-explore/)
   - [Tạo mới **Tài khoản AWS**](https://000001.awsstudygroup.com/vi/)
   - [Quản lý mức chi phí sử dụng trên AWS với **AWS Budgets**](https://000007.awsstudygroup.com/vi/)
-  - [Tìm hiểu về dịch vụ hỗ trợ **AWS Support**](https://000009.awsstudygroup.com/vi/)
+  - [Yêu cầu hỗ trợ với **AWS Support**](https://000009.awsstudygroup.com/vi/)
   - [Quản trị quyền truy cập với _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com/vi/)
   - [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
   - [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
