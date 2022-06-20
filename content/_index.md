@@ -9,10 +9,9 @@ chapter = false
 
 ![CloudJourney](/images/Cloud-Journey-1.png?width=40pc)
 
-Hello friends, thank you for your interest in learning about Amazon Web Services' cloud computing technology. Together we will explore and experience technologies
-and exciting services, experiment with moving applications to the cloud, and apply best practices for system improvement.
+Hi everyone, Thank you for your interest in learning about Amazon Web Services cloud computing technology. Together we will explore and experience awesome technologies and exciting services, experiment with migrating applications to the cloud and apply best practices to improvement your systems.
 
-All exercises are accompanied by detailed instructions with pictures, if you have any problems, you can contact the AWS Study Group for support.
+All hands-on exercises are accompanied by detailed instructions and images. If you experiences any issue, you can join the [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) for support.
 
 #### **Content**
 

@@ -12,7 +12,7 @@ chapter = false
 Xin chào các bạn, cám ơn các bạn đã quan tâm tới việc tìm hiểu công nghệ điện toán đám mây của Amazon Web Services. Chúng ta sẽ cùng nhau khám phá và trải nghiệm những công nghệ 
 và dịch vụ thú vị, thử trải nghiệm việc dịch chuyển các ứng dụng lên nền tảng điện toán đám mây và áp dụng nhưng phương pháp thực hành tốt nhất để cải tiến hệ thống.
 
-Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết bằng hình ảnh, nếu có trục trặc nào các bạn có thể liên hệ nhóm AWS Study Group để được hỗ trợ nhé.
+Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết bằng hình ảnh, nếu có trục trặc nào các bạn có thể liên hệ nhóm [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) để được hỗ trợ nhé.
 
 #### **Nội dung**
 
