@@ -1,6 +1,5 @@
 +++
-title = "Data & Analytics on AWS"
-date = 2021
+title = "Data & Analytics"
 weight = 6
 chapter = false
 pre = "<b>6. </b>"

@@ -1,5 +1,5 @@
 +++
-title = "Optimizing the system on AWS"
+title = "Optimizing the system"
 date = 2020-04-18T00:38:32+07:00
 weight = 3
 chapter = false

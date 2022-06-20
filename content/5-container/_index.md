@@ -1,6 +1,5 @@
 +++
-title = "Container services on AWS"
-date = 2021
+title = "Container services"
 weight = 5
 chapter = false
 pre = "<b>5. </b>"

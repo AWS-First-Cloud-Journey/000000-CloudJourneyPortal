@@ -1,6 +1,5 @@
 +++
-title = "Khám phá các dịch vụ AWS"
-date = 2020-04-18T00:38:32+07:00
+title = "Khám phá dịch vụ AWS"
 weight = 1
 chapter = false
 pre = "<b>1. </b>"
