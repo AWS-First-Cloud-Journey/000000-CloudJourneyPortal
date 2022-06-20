@@ -1,17 +1,17 @@
 +++
-title = "Data & Analytics trên AWS"
+title = "Data & Analytics on AWS"
 date = 2021
 weight = 6
 chapter = false
 pre = "<b>6. </b>"
 +++
 
-Trong phần này, chúng ta sẽ bắt đầu làm việc chi tiết hơn với các dịch vụ về Data & Analytics trên AWS
+In this section, we will start working in more detail with Data & Analytics services on AWS
 
-#### **Nội dung**
+#### **Content**
 
 
-- [Xây dựng **Data lake** trên AWS](https://000035.awsstudygroup.com/vi/)
-- [Xây dựng Datalake với dữ liệu của bạn ](https://000070.awsstudygroup.com/vi/)
-- [Các dịch vụ phân tích dữ liệu trên AWS](https://000072.awsstudygroup.com/vi/)
-- [Bắt đầu với Amazon QuickSight](https://000073.awsstudygroup.com/vi/)
+- [Building **Data lake** on AWS](https://000035.awsstudygroup.com)
+- [Build Datalake with your data](https://000070.awsstudygroup.com)
+- [Data Analytics Services on AWS](https://000072.awsstudygroup.com)
+- [Get started with Amazon QuickSight](https://000073.awsstudygroup.com)

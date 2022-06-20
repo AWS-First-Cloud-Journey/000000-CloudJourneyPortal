@@ -1,53 +1,53 @@
 +++
-title = "Tối ưu hệ thống trên AWS"
+title = "Optimizing the system on AWS"
 date = 2020-04-18T00:38:32+07:00
 weight = 3
 chapter = false
 pre = "<b>3. </b>"
 +++
 
-Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ cùng nhau thực hiện áp dụng các phương pháp thực hành tốt nhất để cải tiến hệ thống của chúng ta thông qua việc tối ưu hóa chi phí, tăng cường tính bảo mật, đảm bảo tính sẵn sàng, hiệu năng cũng như quản lý dễ dàng.
+After migrating and operating the system on AWS, we will work together to apply best practices to improve our system through cost optimization, increased security, ensuring availability, performance, and easy management.
 
-#### **Nội dung**
+#### **Content**
 
-  - **Vận hành**
-    + [Bật tắt máy chủ tự động và nhắn tin qua Slack với **AWS Lambda**](https://000022.awsstudygroup.com/vi/)
-    + [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch** và **Grafana**](https://000029.awsstudygroup.com/vi/)
-    + [Quản lý tài nguyên theo nhóm bằng **Tag** và **Resouce Groups**](https://000027.awsstudygroup.com/vi/)
-    + [Quản lý truy cập dịch vụ _EC2_ bằng **Tag** thông qua **IAM**](https://000028.awsstudygroup.com/vi/)
-    + [Quản lý dịch vụ và tự động hóa tác vụ sử dụng **AWS System Manager**](https://000031.awsstudygroup.com/vi/)
-    + [Làm việc với **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com/vi/)
-    + [Khởi tạo Hạ tầng dưới dạng Code với **AWS CloudFormation**](https://000037.awsstudygroup.com/vi/)
+  - **Operate**
+    + [Automated server shutdown and Slack messaging with **AWS Lambda**](https://000022.awsstudygroup.com)
+    + [Create System Monitor with **Amazon Cloudwatch** and **Grafana**](https://000029.awsstudygroup.com)
+    + [Manage resources in groups with **Tag** and **Resouce Groups**](https://000027.awsstudygroup.com)
+    + [Manage _EC2_ service access with **Tag** through **IAM**](https://000028.awsstudygroup.com)
+    + [Service management and task automation using **AWS System Manager**](https://000031.awsstudygroup.com)
+    + [Working with **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com)
+    + [Initialize Infrastructure as Code with **AWS CloudFormation**](https://000037.awsstudygroup.com)
 
     ---
-  - **Bảo mật**
-    + [Thiết lập _Single Sign-On_ (**Amazon SSO**) cho Organization](https://000012.awsstudygroup.com/vi/)
-    + [Giới hạn Quyền của User với **IAM Permission Boundary**](https://000030.awsstudygroup.com/vi/)
-    + [Giới hạn chuyển Role theo Condition](https://000044.awsstudygroup.com/vi/)
-    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
-    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
-    + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
+  - **Security**
+    + [Set _Single Sign-On_ (**Amazon SSO**) for the Organization](https://000012.awsstudygroup.com)
+    + [Limit User Permissions with **IAM Permission Boundary**](https://000030.awsstudygroup.com)
+    + [Limiting Role Transfer by Condition](https://000044.awsstudygroup.com)
+    + [Check security benchmarks with **AWS Security Hub**](https://000018.awsstudygroup.com)
+    + [Securing Applications and APIs with _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com)   
+    + [Key Management with _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com)
     
     ---
-  - **Độ tin cậy**
-    + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
-    + [Liên kết các _Virtual Private Cloud (VPC)_ với **VPC Peering** ](https://000019.awsstudygroup.com/vi/)
-    + [Quản lý tập trung các kết nối với **AWS Transit Gateway**](https://000020.awsstudygroup.com/vi/)
+  - **Reliability**
+    + [Implement a system backup plan with **AWS Backup**](https://000013.awsstudygroup.com)
+    + [Linking _Virtual Private Clouds (VPCs)_ with **VPC Peering**](https://000019.awsstudygroup.com)
+    + [Centrally manage connections with **AWS Transit Gateway**](https://000020.awsstudygroup.com)
 
     ---
-  - **Hiệu năng**
-    + [Triển khai Ứng dụng với **Docker**](https://000015.awsstudygroup.com/vi/)
-    + [Triển khai Ứng dụng lên _Amazon Elastic Container Service_ (**Amazon ECS**)](https://000016.awsstudygroup.com/vi/)
-    + [Triển khai Ứng dụng với **AWS CodePipeline**](https://000017.awsstudygroup.com/vi/)
-    + [Tự động hóa Triển khai Ứng dụng **AWS CodePipeline**](https://000023.awsstudygroup.com/vi/)
-    + [Lưu trữ dữ liệu không giới hạn trên AWS với **File Storage Gateway**](https://000024.awsstudygroup.com/vi/)
-    + [Triển khai Kho lưu trữ chung cho Windows sử dụng **FSx**](https://000025.awsstudygroup.com/vi/)
-    + [Xây dựng **Data lake** trên AWS](https://000035.awsstudygroup.com/vi/)
-    + [Kiến trúc nâng cao với Amazon DynamoDB](https://000039.awsstudygroup.com/vi/)
+  - **Performance**
+    + [Deploy Applications with **Docker**](https://000015.awsstudygroup.com)
+    + [Deploy Applications to _Amazon Elastic Container Service_ (**Amazon ECS**)](https://000016.awsstudygroup.com)
+    + [Deploy Applications with **AWS CodePipeline**](https://000017.awsstudygroup.com)
+    + [Automating Application Deployment **AWS CodePipeline**](https://000023.awsstudygroup.com)
+    + [Store unlimited data on AWS with **File Storage Gateway**](https://000024.awsstudygroup.com)
+    + [Implement Universal Repository for Windows using **FSx**](https://000025.awsstudygroup.com)
+    + [Building **Data lake** on AWS](https://000035.awsstudygroup.com)
+    + [Advanced Architecture with Amazon DynamoDB](https://000039.awsstudygroup.com)
 
     ---
-  - **Tối ưu chi phí**
-    + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
-    + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
-    + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
+  - **Optimizing costs**
+    + [Choose the right serving size for **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com)
+    + [Visualize **Cost of Usage** on AWS](https://000034.awsstudygroup.com)
+    + [Advanced usage cost analysis with **AWS Glue** and **Amazon Athena**](https://000040.awsstudygroup.com)
     

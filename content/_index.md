@@ -1,105 +1,105 @@
 +++
-title = "Hành trình đầu tiên lên Mây"
+title = "The First Cloud Journey"
 date = 2020-04-18T00:38:32+07:00
 weight = 1 
 chapter = false
 +++
 
-# Hành trình đầu tiên lên Mây
+# The First Cloud Journey
 
 ![CloudJourney](/images/Cloud-Journey-1.png?width=40pc)
 
-Xin chào các bạn, cám ơn các bạn đã quan tâm tới việc tìm hiểu công nghệ điện toán đám mây của Amazon Web Services. Chúng ta sẽ cùng nhau khám phá và trải nghiệm những công nghệ 
-và dịch vụ thú vị, thử trải nghiệm việc dịch chuyển các ứng dụng lên nền tảng điện toán đám mây và áp dụng nhưng phương pháp thực hành tốt nhất để cải tiến hệ thống.
+Hello friends, thank you for your interest in learning about Amazon Web Services' cloud computing technology. Together we will explore and experience technologies
+and exciting services, experiment with moving applications to the cloud, and apply best practices for system improvement.
 
-Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết bằng hình ảnh, nếu có trục trặc nào các bạn có thể liên hệ nhóm AWS Study Group để được hỗ trợ nhé.
+All exercises are accompanied by detailed instructions with pictures, if you have any problems, you can contact the AWS Study Group for support.
 
-#### **Nội dung**
+#### **Content**
 
-+ [**Khám phá các dịch vụ AWS**](1-explore/)
-  - [Tạo mới **Tài khoản AWS**](https://000001.awsstudygroup.com/vi/)
-  - [Quản lý mức chi phí sử dụng trên AWS với **AWS Budgets**](https://000007.awsstudygroup.com/vi/)
-  - [Tìm hiểu về dịch vụ hỗ trợ **AWS Support**](https://000009.awsstudygroup.com/vi/)
-  - [Quản trị quyền truy cập với _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com/vi/)
-  - [Triển khai hạ tầng mạng với _Amazon Virtual Private Cloud_ (**Amazon VPC**)](https://000003.awsstudygroup.com/vi/)
-  - [Bắt đầu và triển khai ứng dụng trên _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com/vi/)
-  - [Cấp quyền cho ứng dụng truy cập dịch vụ AWS thông qua **IAM Role** (**AWS IAM**)](https://000048.awsstudygroup.com/vi/)
-  - [Sử dụng Cloud IDE trên trình duyệt với **AWS Cloud9**](https://000049.awsstudygroup.com/vi/)
-  - [Hosting static website với **Amazon S3**](https://000057.awsstudygroup.com/vi/)
-  - [Tạo cơ sở dữ liệu trên _Amazon Relational Database Service_ (**Amazon RDS**)](https://000005.awsstudygroup.com/vi/)
-  - [Tối ưu chi phí tính toán với _Amazon Lightsail_  (**Amazon Lightsail**)](https://000045.awsstudygroup.com/vi/)
-  - [Tự động mở rộng qui mô ứng dụng với **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com/vi/)
-  - [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)
-  - [Thiết lập hệ thống DNS hybrid tích hợp giữa môi trường local và Amazon VPC với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
-  - [Sử dụng AWS CLI trên các _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com/vi/)
++ [**Explore AWS Services**](1-explore/)
+  - [Create new **AWS Account**](https://000001.awsstudygroup.com)
+  - [Manage usage costs on AWS with **AWS Budgets**](https://000007.awsstudygroup.com)
+  - [Learn about support services **AWS Support**](https://000009.awsstudygroup.com)
+  - [Manage access with _AWS Identity and Access Management_ (**AWS IAM**)](https://000002.awsstudygroup.com)
+  - [Deploy network infrastructure with Amazon Virtual Private Cloud (**Amazon VPC**)](https://000003.awsstudygroup.com)
+  - [Getting Started and Deploying Applications on _Amazon Compute Cloud_ (**Amazon EC2**)](https://000004.awsstudygroup.com)
+  - [Grant application permissions to access AWS services through **IAM Role** (**AWS IAM**)](https://000048.awsstudygroup.com)
+  - [Use the Cloud IDE in the browser with **AWS Cloud9**](https://000049.awsstudygroup.com)
+  - [Hosting static website with **Amazon S3**](https://000057.awsstudygroup.com)
+  - [Create a database on Amazon Relational Database Service (**Amazon RDS**)](https://000005.awsstudygroup.com)
+  - [Optimize compute costs with Amazon Lightsail (**Amazon Lightsail**)](https://000045.awsstudygroup.com)
+  - [Automate Application Scaling with **Amazon EC2 Autoscaling**](https://000006.awsstudygroup.com)
+  - [Create System Monitor with **Amazon Cloudwatch**](https://000008.awsstudygroup.com)
+  - [Set up a hybrid DNS system that integrates between local and Amazon VPC environments with **Amazon Route53**](https://000010.awsstudygroup.com)
+  - [Using AWS CLI on _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com)
 
   ---
-+ [**Dịch chuyển lên AWS**](2-migrate/)
-  - [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
-  - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
-  - [Dịch chuyển CSDL với _AWS Database Migration Service_ (**DMS**) và _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com/vi/)
++ [**Migrate to AWS**](2-migrate/)
+  - [Move apps with **Cloud Endure**](https://000021.awsstudygroup.com)
+  - [Migrate virtual servers with **AWS VM Import/Export**](https://000014.awsstudygroup.com)
+  - [Database Migration with _AWS Database Migration Service_ (**DMS**) and _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com)
   ---
-+ [**Tối ưu hệ thống trên AWS**](3-optimize/)
++ [**Optimizing the system on AWS**](3-optimize/)
 
-  - **Vận hành**
-    + [Bật tắt máy chủ tự động và nhắn tin qua Slack với **AWS Lambda**](https://000022.awsstudygroup.com/vi/)
-    + [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch** và **Grafana**](https://000029.awsstudygroup.com/vi/)
-    + [Quản lý tài nguyên theo nhóm bằng **Tag** và **Resouce Groups**](https://000027.awsstudygroup.com/vi/)
-    + [Quản lý truy cập dịch vụ **EC2** bằng **Tag** thông qua **IAM**](https://000028.awsstudygroup.com/vi/)
-    + [Quản lý dịch vụ và tự động hóa tác vụ sử dụng **AWS System Manager**](https://000031.awsstudygroup.com/vi/)
-    + [Làm việc với **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com/vi/)
-    + [Khởi tạo Hạ tầng dưới dạng Code với **AWS CloudFormation**](https://000037.awsstudygroup.com/vi/)
+  - **Operate**
+    + [Automated server shutdown and Slack messaging with **AWS Lambda**](https://000022.awsstudygroup.com)
+    + [Create System Monitor with **Amazon Cloudwatch** and **Grafana**](https://000029.awsstudygroup.com)
+    + [Manage resources in groups with **Tag** and **Resouce Groups**](https://000027.awsstudygroup.com)
+    + [**EC2** Service Access Management with **Tag** through **IAM**](https://000028.awsstudygroup.com)
+    + [Service management and task automation using **AWS System Manager**](https://000031.awsstudygroup.com)
+    + [Working with **AWS System Manager** - Session Manager](https://000058.awsstudygroup.com)
+    + [Initialize Infrastructure as Code with **AWS CloudFormation**](https://000037.awsstudygroup.com)
 
-  - **Bảo mật**
-    + [Thiết lập _Single Sign-On_ (**Amazon SSO**) cho Organization](https://000012.awsstudygroup.com/vi/)
-    + [Giới hạn Quyền của User với **IAM Permission Boundary**](https://000030.awsstudygroup.com/vi/)
-    + [Giới hạn chuyển Role theo Condition](https://000044.awsstudygroup.com/vi/)
-    + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
-    + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
-    + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
+  - **Security**
+    + [Set _Single Sign-On_ (**Amazon SSO**) for Organization](https://000012.awsstudygroup.com)
+    + [Limit User Permissions with **IAM Permission Boundary**](https://000030.awsstudygroup.com)
+    + [Limiting Role Transfer by Condition](https://000044.awsstudygroup.com)
+    + [Check security benchmarks with **AWS Security Hub**](https://000018.awsstudygroup.com)
+    + [Securing Applications and APIs with _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com)   
+    + [Key Management with _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com)
   
-  - **Độ tin cậy**
-    + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
-    + [Liên kết các _Virtual Private Cloud (VPC)_ với **VPC Peering** ](https://000019.awsstudygroup.com/vi/)
-    + [Quản lý tập trung các kết nối với **AWS Transit Gateway**](https://000020.awsstudygroup.com/vi/)
+  - **Reliability**
+    + [Implement a system backup plan with **AWS Backup**](https://000013.awsstudygroup.com)
+    + [Linking _Virtual Private Clouds (VPCs)_ with **VPC Peering** ](https://000019.awsstudygroup.com/)
+    + [Centrally manage connections with **AWS Transit Gateway**](https://000020.awsstudygroup.com)
     
-  - **Hiệu năng**
-    + [Triển khai Ứng dụng với **Docker**](https://000015.awsstudygroup.com/vi/)
-    + [Triển khai Ứng dụng lên _Amazon Elastic Container Service_ (**Amazon ECS**)](https://000016.awsstudygroup.com/vi/)
-    + [Triển khai Ứng dụng với **AWS CodePipeline**](https://000017.awsstudygroup.com/vi/)
-    + [Tự động hóa Triển khai Ứng dụng **AWS CodePipeline**](https://000023.awsstudygroup.com/vi/)
-    + [Lưu trữ dữ liệu không giới hạn trên AWS với **File Storage Gateway**](https://000024.awsstudygroup.com/vi/)
-    + [Triển khai Kho lưu trữ chung cho Windows sử dụng **FSx**](https://000025.awsstudygroup.com/vi/)
-    + [Kiến trúc nâng cao với Amazon DynamoDB](https://000039.awsstudygroup.com/vi/)
+  - **Performance**
+    + [Deploy Applications with **Docker**](https://000015.awsstudygroup.com)
+    + [Deploy Applications to _Amazon Elastic Container Service_ (**Amazon ECS**)](https://000016.awsstudygroup.com)
+    + [Deploy Applications with **AWS CodePipeline**](https://000017.awsstudygroup.com)
+    + [Automating Application Deployment **AWS CodePipeline**](https://000023.awsstudygroup.com)
+    + [Store unlimited data on AWS with **File Storage Gateway**](https://000024.awsstudygroup.com)
+    + [Implement Universal Repository for Windows using **FSx**](https://000025.awsstudygroup.com)
+    + [Advanced Architecture with Amazon DynamoDB](https://000039.awsstudygroup.com)
 
-  - **Tối ưu chi phí**
-    + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
-    + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
-    + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
+  - **Optimizing costs**
+    + [Choose the right server size for **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com)
+    + [Visualize **Cost of Usage** on AWS](https://000034.awsstudygroup.com)
+    + [Advanced usage cost analysis with **AWS Glue** and **Amazon Athena**](https://000040.awsstudygroup.com)
   ---
-+ [**Hiện đại hóa ứng dụng trên AWS**](4-mordenize/)
-  - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
-  - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
-  - [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
-  - [Cơ cấu lại dữ liệu và quy trình làm việc](https://000053.awsstudygroup.com/vi/)
-  - [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
-  - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
-  - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
-  - [Bắt đầu với AWS Step Functions](https://000047.awsstudygroup.com/vi/)
++ [**Application Modernization on AWS**](4-mordenize/)
+  - [Application migrate **Monolith**](https://000050.awsstudygroup.com)
+  - [Auto-release apps](https://000051.awsstudygroup.com)
+  - [Create a Microservice](https://000052.awsstudygroup.com)
+  - [Data and workflow restructuring](https://000053.awsstudygroup.com)
+  - [Microservices Messaging and Eventing](https://000054.awsstudygroup.com)
+  - [Create and authenticate Single Page Application](https://000055.awsstudygroup.com)
+  - [Experience AI services on AWS](https://000056.awsstudygroup.com)
+  - [Getting Started with AWS Step Functions](https://000047.awsstudygroup.com)
 ---
-+ [**Các dịch vụ về Container trên AWS**](5-container/)
-  - [Bắt đầu với Amazon Lightsail Container (**Amazon Lightsail**)](https://000046.awsstudygroup.com/vi/)
-  - [Bắt đầu với Amazon **EKS**](https://000126.awsstudygroup.com/vi/)
-  - [CI/CD với CodePipeline](https://000152.awsstudygroup.com/vi/)
-  - [Monolith to Microservices với Docker và AWS Fargate](https://000067.awsstudygroup.com/vi/)
-  - [CI/CD trên EKS với CodePipeline và GitHub](https://000062.awsstudygroup.com/vi/)
++ [**Container Services on AWS**](5-container/)
+  - [Getting Started with Amazon Lightsail Containers (**Amazon Lightsail**)](https://000046.awsstudygroup.com)
+  - [Get started with Amazon **EKS**](https://000126.awsstudygroup.com)
+  - [CI/CD with CodePipeline](https://000152.awsstudygroup.com)
+  - [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsstudygroup.com)
+  - [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsstudygroup.com)
 
 ---
-+ [**Các dịch vụ về Data Analytics trên AWS**](6-dataandanalytic/)
-  - [Xây dựng **Data lake** trên AWS](https://000035.awsstudygroup.com/vi/)
-  - [Xây dựng Datalake với dữ liệu của bạn ](https://000070.awsstudygroup.com/vi/)
-  - [Các dịch vụ phân tích dữ liệu trên AWS](https://000072.awsstudygroup.com/vi/)
-  - [Bắt đầu với Amazon QuickSight](https://000073.awsstudygroup.com/vi/)
++ [**Data Analytics Services on AWS**](6-dataandanalytic/)
+  - [Building **Data lake** on AWS](https://000035.awsstudygroup.com)
+  - [Build Datalake with your data](https://000070.awsstudygroup.com)
+  - [Data Analytics Services on AWS](https://000072.awsstudygroup.com)
+  - [Get started with Amazon QuickSight](https://000073.awsstudygroup.com)
 ---
-+ [**Các dịch vụ về AI/ML trên AWS**](7-aimlservice/)
-  - [Bắt đầu với Amazon SageMaker](https://000200.awsstudygroup.com/vi/)
++ [**AI/ML Services on AWS**](7-aimlservice/)
+  - [Get started with Amazon SageMaker](https://000200.awsstudygroup.com) 
