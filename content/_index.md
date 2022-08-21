@@ -72,9 +72,11 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [Advanced Architecture with Amazon DynamoDB](https://000039.awsstudygroup.com)
 
   - **Optimizing costs**
-    + [Choose the right server size for **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com)
+    + [Optimize cost with Savings Plans, Reserved Instance, Reserved DB Instance](https://000042.awsstudygroup.com/en/)
+    + [Choose the right serving size for **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com)
     + [Visualize **Cost of Usage** on AWS](https://000034.awsstudygroup.com)
     + [Advanced usage cost analysis with **AWS Glue** and **Amazon Athena**](https://000040.awsstudygroup.com)
+    
   ---
 + [**Application Modernization on AWS**](4-mordenize/)
   - [Application migrate **Monolith**](https://000050.awsstudygroup.com)

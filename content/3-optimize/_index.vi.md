@@ -47,6 +47,7 @@ Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ c
 
     ---
   - **Tối ưu chi phí**
+    + [Tìm hiểu về Savings Plans, Reserved Instance, Reserved DB Instance](https://000042.awsstudygroup.com/vi/)
     + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
     + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
     + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
