@@ -47,7 +47,7 @@ After migrating and operating the system on AWS, we will work together to apply 
 
     ---
   - **Optimizing costs**
-    + [Optimize cost with Savings Plans, Reserved Instance, Reserved DB Instance](https://000042.awsstudygroup.com/en/)
+    + [Optimize cost with Savings Plans, Reserved Instance, Reserved DB Instance](https://000042.awsstudygroup.com)
     + [Choose the right serving size for **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com)
     + [Visualize **Cost of Usage** on AWS](https://000034.awsstudygroup.com)
     + [Advanced usage cost analysis with **AWS Glue** and **Amazon Athena**](https://000040.awsstudygroup.com)
