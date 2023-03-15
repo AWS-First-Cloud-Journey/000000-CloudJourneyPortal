@@ -26,3 +26,4 @@ nếu bạn mới làm quen với điện toán đám mây, các bạn hãy làm
 - [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)]
 - [Thiết lập hệ thống DNS hybrid tích hợp giữa _môi trường Local_ và _Amazon VPC_ với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
 - [Sử dụng **AWS CLI** trên các _Amazon EC2 (Windows/Ubuntu)_](https://000011.awsstudygroup.com/vi/)
+- [Highly Available Web Application Workshop](https://000021.awsstudygroup.com)

@@ -31,10 +31,10 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
   - [Create System Monitor with **Amazon Cloudwatch**](https://000008.awsstudygroup.com)
   - [Set up a hybrid DNS system that integrates between local and Amazon VPC environments with **Amazon Route53**](https://000010.awsstudygroup.com)
   - [Using AWS CLI on _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com)
+  - [Highly Available Web Application Workshop](https://000021.awsstudygroup.com)
 
   ---
 + [**Migrate to AWS**](2-migrate/)
-  - [Move apps with **Cloud Endure**](https://000021.awsstudygroup.com)
   - [Migrate virtual servers with **AWS VM Import/Export**](https://000014.awsstudygroup.com)
   - [Database Migration with _AWS Database Migration Service_ (**DMS**) and _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com)
   ---

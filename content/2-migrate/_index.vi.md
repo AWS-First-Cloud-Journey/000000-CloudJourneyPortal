@@ -11,6 +11,5 @@ pre = "<b>2. </b>"
 
 #### Nội dung
 
-- [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
 - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
 - [Dịch chuyển CSDL với _AWS Database Migration Service_ (**DMS**) và _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com/vi/)

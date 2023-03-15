@@ -32,10 +32,10 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Tạo bảng theo dõi hệ thống với **Amazon Cloudwatch**](https://000008.awsstudygroup.com/vi/)
   - [Thiết lập hệ thống DNS hybrid tích hợp giữa môi trường local và Amazon VPC với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
   - [Sử dụng AWS CLI trên các _Amazon EC2_ (**Windows/Ubuntu**)](https://000011.awsstudygroup.com/vi/)
+  - [Highly Available Web Application Workshop](https://000021.awsstudygroup.com)
 
   ---
 + [**Dịch chuyển lên AWS**](2-migrate/)
-  - [Dịch chuyển ứng dụng với **Cloud Endure**](https://000021.awsstudygroup.com/vi/)
   - [Dịch chuyển máy chủ ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
   - [Dịch chuyển CSDL với _AWS Database Migration Service_ (**DMS**) và _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com/vi/)
   ---

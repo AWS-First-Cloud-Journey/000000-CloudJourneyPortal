@@ -26,3 +26,4 @@ If you are new to cloud computing, please do it in order.
 - [Create System Monitor with **Amazon Cloudwatch**](https://000008.awsstudygroup.com)
 - [Set up an integrated hybrid DNS system between _Local_ and _Amazon VPC_ environments with **Amazon Route53**](https://000010.awsstudygroup.com)
 - [Using **AWS CLI** on _Amazon EC2 (Windows/Ubuntu)_](https://000011.awsstudygroup.com)
+- [Highly Available Web Application Workshop](https://000021.awsstudygroup.com)

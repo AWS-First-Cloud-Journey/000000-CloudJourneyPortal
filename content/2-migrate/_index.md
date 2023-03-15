@@ -11,6 +11,5 @@ In the second step, we will learn together how to migrate services in the tradit
 
 #### Content
 
-- [Move apps with **Cloud Endure**](https://000021.awsstudygroup.com)
 - [Migrate virtual servers with **AWS VM Import/Export**](https://000014.awsstudygroup.com)
 - [Database Migration with _AWS Database Migration Service_ (**DMS**) and _Schema Conversion Tool_(**SCT**)](https://000043.awsstudygroup.com)
