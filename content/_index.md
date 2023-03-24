@@ -88,13 +88,13 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
   - [Experience AI services on AWS](https://000056.awsstudygroup.com)
   - [Getting Started with AWS Step Functions](https://000047.awsstudygroup.com)
   - [Serverless - Lambda interacting with **S3** and **DynamoDB**](https://000078.awsstudygroup.com/)
-  - [Serverless - Guide to writing Frontend calling **API Gateway**](https://000079.awsstudygroup.com/)
-  - [Serverless - Deploying applications on **SAM**](https://000080.awsstudygroup.com/)
+  - [Serverless - Build Frontend to call **API Gateway**](https://000079.awsstudygroup.com/)
+  - [Serverless - Deploying applications with **SAM**](https://000080.awsstudygroup.com/)
   - [Serverless - Authentication with **Amazon Cognito**](https://000081.awsstudygroup.com/)
-  - [Serverless - Setting up static website page with SSL on S3](https://000082.awsstudygroup.com/)
+  - [Serverless - Setting up  SSL **for your serverless app**](https://000082.awsstudygroup.com/)
   - [Serverless - Processing orders with **SQS** and **SNS**](https://000083.awsstudygroup.com/)
   - [Serverless - CI/CD with **AWS CodePipeline**](https://000084.awsstudygroup.com/)
-  - [Serverless - Monitoring **Lambda** with **CloudWatch** and **X-Ray**](https://000085.awsstudygroup.com/)
+  - [Serverless - Monitoring  **Serverless app** with **CloudWatch** and **X-Ray**](https://000085.awsstudygroup.com/)
   - [Serverless - Introduction to **AWS AppSync**](https://000086.awsstudygroup.com/)
     
 ---
