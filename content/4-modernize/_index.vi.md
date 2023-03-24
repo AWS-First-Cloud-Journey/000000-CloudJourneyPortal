@@ -17,4 +17,13 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
 - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
 - [Bắt đầu với AWS Step Functions](https://000047.awsstudygroup.com/vi/)
-    
+- [Serverless - Lambda tương tác với **S3** và **DynamoDB**](https://000078.awsstudygroup.com/vi/)
+- [Serverless - Hướng dẫn viết Frontend gọi **API Gateway**](https://000079.awsstudygroup.com/vi/)
+- [Serverless - Triển khai ứng dụng trên **SAM**](https://000080.awsstudygroup.com/vi/)
+- [Serverless - Xác thực với **Amazon Cognito**](https://000081.awsstudygroup.com/vi/))
+- [Serverless - Thiết lập trang website static có **SSL** trên S3](https://000082.awsstudygroup.com/vi/)
+- [Serverless - Xử lý đơn hàng với **SQS** và **SNS**](https://000083.awsstudygroup.com/vi/)
+- [Serverless - CI/CD với **AWS CodePipeline**](https://000084.awsstudygroup.com/vi/)
+- [Serverless - Giám sát **Lambda** với **CloudWatch** và **X-Ray**](https://000085.awsstudygroup.com/vi/)
+- [Serverless - Giới thiệu **AWS AppSync**](https://000086.awsstudygroup.com/vi/)
+   

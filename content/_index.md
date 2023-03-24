@@ -87,6 +87,16 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
   - [Create and authenticate Single Page Application](https://000055.awsstudygroup.com)
   - [Experience AI services on AWS](https://000056.awsstudygroup.com)
   - [Getting Started with AWS Step Functions](https://000047.awsstudygroup.com)
+  - [Serverless - Lambda interacting with **S3** and **DynamoDB**](https://000078.awsstudygroup.com/)
+  - [Serverless - Guide to writing Frontend calling **API Gateway**](https://000079.awsstudygroup.com/)
+  - [Serverless - Deploying applications on **SAM**](https://000080.awsstudygroup.com/)
+  - [Serverless - Authentication with Amazon Cognito](https://000081.awsstudygroup.com/)
+  - [Serverless - Setting up static website page with SSL on S3](https://000082.awsstudygroup.com/)
+  - [Serverless - Processing orders with SQS and SNS](https://000083.awsstudygroup.com/)
+  - [Serverless - CI/CD with AWS CodePipeline](https://000084.awsstudygroup.com/)
+  - [Serverless - Monitoring Lambda with CloudWatch and X-Ray](https://000085.awsstudygroup.com/)
+  - [Serverless - Introduction to AWS AppSync](https://000086.awsstudygroup.com/)
+    
 ---
 + [**Container Services on AWS**](5-container/)
   - [Getting Started with Amazon Lightsail Containers (**Amazon Lightsail**)](https://000046.awsstudygroup.com)
