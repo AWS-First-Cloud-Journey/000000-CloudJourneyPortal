@@ -56,6 +56,10 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [Check security benchmarks with **AWS Security Hub**](https://000018.awsstudygroup.com)
     + [Securing Applications and APIs with _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com)   
     + [Key Management with _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com)
+    + [Secrets Manager với RDS và Fargate](https://000096.awsstudygroup.com/vi)
+    + [Firewall Manager Audit Limit SG Remote Access](https://000097.awsstudygroup.com/vi)
+    + [AWS GuardDuty](https://000098.awsstudygroup.com/vi)
+    + [EC2 Image Builder Autonomous Patching](https://000099.awsstudygroup.com/vi)
   
   - **Reliability**
     + [Implement a system backup plan with **AWS Backup**](https://000013.awsstudygroup.com)
@@ -79,23 +83,32 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     
   ---
 + [**Application Modernization on AWS**](4-mordenize/)
-  - [Application migrate **Monolith**](https://000050.awsstudygroup.com)
-  - [Auto-release apps](https://000051.awsstudygroup.com)
-  - [Create a Microservice](https://000052.awsstudygroup.com)
-  - [Data and workflow restructuring](https://000053.awsstudygroup.com)
-  - [Microservices Messaging and Eventing](https://000054.awsstudygroup.com)
-  - [Create and authenticate Single Page Application](https://000055.awsstudygroup.com)
-  - [Experience AI services on AWS](https://000056.awsstudygroup.com)
-  - [Getting Started with AWS Step Functions](https://000047.awsstudygroup.com)
-  - [Serverless - Lambda interacting with **S3** and **DynamoDB**](https://000078.awsstudygroup.com/)
-  - [Serverless - Build Frontend to call **API Gateway**](https://000079.awsstudygroup.com/)
-  - [Serverless - Deploying applications with **SAM**](https://000080.awsstudygroup.com/)
-  - [Serverless - Authentication with **Amazon Cognito**](https://000081.awsstudygroup.com/)
-  - [Serverless - Setting up  SSL **for your serverless app**](https://000082.awsstudygroup.com/)
-  - [Serverless - Processing orders with **SQS** and **SNS**](https://000083.awsstudygroup.com/)
-  - [Serverless - CI/CD with **AWS CodePipeline**](https://000084.awsstudygroup.com/)
-  - [Serverless - Monitoring  **Serverless app** with **CloudWatch** and **X-Ray**](https://000085.awsstudygroup.com/)
-  - [Serverless - Introduction to **AWS AppSync**](https://000086.awsstudygroup.com/)
+
+    - **Serverless - DevAx Series**
+      - [Application migrate **Monolith**](https://000050.awsstudygroup.com)
+      - [Auto-release apps](https://000051.awsstudygroup.com)
+      - [Create a **Miccroservice**](https://000052.awsstudygroup.com)
+      - [Data and workflow restructuring](https://000053.awsstudygroup.com)
+      - [Microservices Messaging and Eventing](https://000054.awsstudygroup.com)
+      - [Create and authenticate Single Page Application](https://000055.awsstudygroup.com)
+      - [Experience AI services on AWS](https://000056.awsstudygroup.com)
+      - [Getting Started with **AWS Step Functions**](https://000047.awsstudygroup.com)
+
+    - **Serverless - Book Store Series**
+      - [Serverless - Lambda interacting with **S3** and **DynamoDB**](https://000078.awsstudygroup.com/)
+      - [Serverless - Build Frontend to call **API Gateway**](https://000079.awsstudygroup.com/)
+      - [Serverless - Deploying applications with **SAM**](https://000080.awsstudygroup.com/)
+      - [Serverless - Authentication with **Amazon Cognito**](https://000081.awsstudygroup.com/)
+      - [Serverless - Setting up  SSL **for your serverless app**](https://000082.awsstudygroup.com/)
+      - [Serverless - Processing orders with **SQS** and **SNS**](https://000083.awsstudygroup.com/)
+      - [Serverless - CI/CD with **AWS CodePipeline**](https://000084.awsstudygroup.com/)
+      - [Serverless - Monitoring  **Serverless app** with **CloudWatch** and **X-Ray**](https://000085.awsstudygroup.com/)
+      - [Serverless - Introduction to **AWS AppSync**](https://000086.awsstudygroup.com/)
+
+  - **Serverless - Document Management System Series**
+    - [Serverless - Interacting with **DynamoDB** using **Lambda**](https://000133.awsstudygroup.com/)
+    - [Serverless - Using Authentication and Storage **Amplify** for Serverless Applications](https://000134.awsstudygroup.com/)
+    - [Serverless - Guide to writing Front-End code to call **API Gateway**](https://000135.awsstudygroup.com/)
     
 ---
 + [**Container Services on AWS**](5-container/)

@@ -57,6 +57,10 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
     + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
     + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
+    + [Secrets Manager với RDS và Fargate](https://000096.awsstudygroup.com/vi)
+    + [Firewall Manager Audit Limit SG Remote Access](https://000097.awsstudygroup.com/vi)
+    + [AWS GuardDuty](https://000098.awsstudygroup.com/vi)
+    + [EC2 Image Builder Autonomous Patching](https://000099.awsstudygroup.com/vi)
   
   - **Độ tin cậy**
     + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
@@ -79,23 +83,35 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
   ---
 + [**Hiện đại hóa ứng dụng trên AWS**](4-mordenize/)
-  - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
-  - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
-  - [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
-  - [Cơ cấu lại dữ liệu và quy trình làm việc](https://000053.awsstudygroup.com/vi/)
-  - [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
-  - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
-  - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
-  - [Bắt đầu với AWS Step Functions](https://000047.awsstudygroup.com/vi/)
-  - [Serverless - Lambda tương tác với **S3** và **DynamoDB**](https://000078.awsstudygroup.com/vi/)
-  - [Serverless - Hướng dẫn viết Frontend gọi **API Gateway**](https://000079.awsstudygroup.com/vi/)
-  - [Serverless - Triển khai ứng dụng trên **SAM**](https://000080.awsstudygroup.com/vi/)
-  - [Serverless - Xác thực với **Amazon Cognito**](https://000081.awsstudygroup.com/vi/))
-  - [Serverless - Thiết lập trang website static có **SSL** trên S3](https://000082.awsstudygroup.com/vi/)
-  - [Serverless - Xử lý đơn hàng với **SQS** và **SNS**](https://000083.awsstudygroup.com/vi/)
-  - [Serverless - CI/CD với **AWS CodePipeline**](https://000084.awsstudygroup.com/vi/)
-  - [Serverless - Giám sát **Lambda** với **CloudWatch** và **X-Ray**](https://000085.awsstudygroup.com/vi/)
-  - [Serverless - Giới thiệu **AWS AppSync**](https://000086.awsstudygroup.com/vi/)
+
+  - **Serverless - DevAx Series**
+
+    - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
+    - [Tự động phát hành ứng dụng](https://000051.awsstudygroup.com/vi/)
+    - [Tạo một Microservice](https://000052.awsstudygroup.com/vi/)
+    - [Cơ cấu lại dữ liệu và quy trình làm việc](https://000053.awsstudygroup.com/vi/)
+    - [Microservice Messaging và Eventing](https://000054.awsstudygroup.com/vi/)
+    - [Tạo và chứng thực Single Page Application](https://000055.awsstudygroup.com/vi/)
+    - [Trải nghiệm các dịch vụ AI trên AWS](https://000056.awsstudygroup.com/vi/)
+    - [Bắt đầu với AWS Step Functions](https://000047.awsstudygroup.com/vi/)
+
+  - **Serverless - Book Store Series**
+
+    - [Serverless - Lambda tương tác với **S3** và **DynamoDB**](https://000078.awsstudygroup.com/vi/)
+    - [Serverless - Hướng dẫn viết Frontend gọi **API Gateway**](https://000079.awsstudygroup.com/vi/)
+    - [Serverless - Triển khai ứng dụng trên **SAM**](https://000080.awsstudygroup.com/vi/)
+    - [Serverless - Xác thực với **Amazon Cognito**](https://000081.awsstudygroup.com/vi/))
+    - [Serverless - Thiết lập trang website static có **SSL** trên S3](https://000082.awsstudygroup.com/vi/)
+    - [Serverless - Xử lý đơn hàng với **SQS** và **SNS**](https://000083.awsstudygroup.com/vi/)
+    - [Serverless - CI/CD với **AWS CodePipeline**](https://000084.awsstudygroup.com/vi/)
+    - [Serverless - Giám sát **Lambda** với **CloudWatch** và **X-Ray**](https://000085.awsstudygroup.com/vi/)
+    - [Serverless - Giới thiệu **AWS AppSync**](https://000086.awsstudygroup.com/vi/)
+
+  - **Serverless - Document Management System Series**
+
+    - [Serverless - Tương tác với **DynamoDB** bằng **Lambda**](https://000133.awsstudygroup.com/vi)
+    - [Serverless -Sử dụng xác thực và lưu trữ Amplify cho các ứng dụng serverless](https://000134.awsstudygroup.com/vi)
+    - [Serverless - Hướng dẫn viết mã Front-End để gọi **API Gateway**](https://000135.awsstudygroup.com/vi)
 ---
 + [**Các dịch vụ về Container trên AWS**](5-container/)
   - [Bắt đầu với Amazon Lightsail Container (**Amazon Lightsail**)](https://000046.awsstudygroup.com/vi/)
