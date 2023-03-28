@@ -57,10 +57,10 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Kiểm tra đánh giá tiêu chuẩn bảo mật với **AWS Security Hub**](https://000018.awsstudygroup.com/vi/)
     + [Bảo mật Ứng dụng và API với _Web Application Firewall_ (**AWS WAF**)](https://000026.awsstudygroup.com/vi/)   
     + [Quản lý Khóa với dịch vụ _Key Management Service_ (**AWS KMS**)](https://000033.awsstudygroup.com/vi/)
-    + [Secrets Manager với RDS và Fargate](https://000096.awsstudygroup.com/vi)
-    + [Firewall Manager Audit Limit SG Remote Access](https://000097.awsstudygroup.com/vi)
-    + [AWS GuardDuty](https://000098.awsstudygroup.com/vi)
-    + [EC2 Image Builder Autonomous Patching](https://000099.awsstudygroup.com/vi)
+    + [**Secrets Manager** với **RDS** và **Fargate**](https://000096.awsstudygroup.com/vi)
+    + [**Firewall Manager** Audit Limit SG Remote Access](https://000097.awsstudygroup.com/vi)
+    + [**AWS GuardDuty**](https://000098.awsstudygroup.com/vi)
+    + [**EC2 Image Builder** Autonomous Patching](https://000099.awsstudygroup.com/vi)
   
   - **Độ tin cậy**
     + [Triển khai kế hoạch sao lưu hệ thống với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
@@ -74,7 +74,7 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Tự động hóa Triển khai Ứng dụng **AWS CodePipeline**](https://000023.awsstudygroup.com/vi/)
     + [Lưu trữ dữ liệu không giới hạn trên AWS với **File Storage Gateway**](https://000024.awsstudygroup.com/vi/)
     + [Triển khai Kho lưu trữ chung cho Windows sử dụng **FSx**](https://000025.awsstudygroup.com/vi/)
-    + [Kiến trúc nâng cao với Amazon DynamoDB](https://000039.awsstudygroup.com/vi/)
+    + [Kiến trúc nâng cao với **Amazon DDynamoDB**](https://000039.awsstudygroup.com/vi/)
 
   - **Tối ưu chi phí**
     + [Tối ưu chi phí với **Savings Plans, Reserved Instance, Reserved DB Instance**](https://000042.awsstudygroup.com/vi/)
