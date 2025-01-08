@@ -16,9 +16,11 @@ Mục tiêu chính của FCJ Workforce là xây dựng một đội ngũ AWS bui
 ### Câu hỏi thường gặp (FAQ)
 
 **Chương trình học bắt đầu khi nào và kết thúc khi nào?** 
+
 FCJ Workforce thường có 2 đợt tuyển sinh lớn trong năm, vào tháng 1 và tháng 7. Mỗi khóa học kéo dài 6 tháng. Tuy nhiên, học viên có thể tiếp tục học tập và giao lưu với cộng đồng không giới hạn thời gian sau khi kết thúc khóa chính thức.
 
 **Nội dung chương trình học có những gì?**
+
 Chương trình bao gồm:
 - Kiến thức lý thuyết cơ bản về AWS
 - Tập trung vào kỹ năng thực hành (hands-on) trên AWS với Hơn 100 bài thực hành
@@ -26,12 +28,14 @@ Chương trình bao gồm:
 - Phát triển kỹ năng mềm như kết nối, chia sẻ, viết tài liệu, thuyết trình, làm việc nhóm và tính cam kết
 
 **Chương trình có thu học phí hay mất chi phí gì không?**
+
 FCJ Workforce là chương trình phi lợi nhuận nên không có học phí.
 Các bạ sẽ cần đầu tư một số chi phí sau :
 - Chi phí áo đồng phục: **250,000 VND** (Coolmate)
 - Chi phí thực hành: ước tính khoảng **500,000 VND/tháng** (nếu quản lý tài khoản AWS tốt)
 
 **Chương trình online hay offline?**
+
 Chương trình theo hình thức tự học (self-paced).Các bạn học viên có thể học theo tốc độ phù hợp với bản thân
 Chúng ta sẽ hỗ trợ lẫn nhau giữa các học viên và từ cộng đồng AWS Study Group.
 
@@ -40,6 +44,7 @@ Chúng ta sẽ hỗ trợ lẫn nhau giữa các học viên và từ cộng đ�
 Để tốt nghiệp, các bạn sẽ cần xây dựng tối thiểu 5 workshop hands-on chất lượng để thể hiện năng lực AWS. Ngoài ra các bạn cũng sẽ cần đảm bảo hoàn thành toàn bộ nội dung video và bài thực hành cơ bản.
 
 **Chương trình có đảm bảo đầu ra khi hoàn tất không?**
+
 Đội ngũ tình nguyện có thể hỗ trợ các bạn những việc sau để tăng khả năng tìm kiếm và cạnh tranh việc làm cho các bạn tốt nghiệp:
 - Hỗ trợ mộc thực tập cho sinh viên
 - Ưu tiên giới thiệu việc làm tại các đối tác và khách hàng của AWS cho học viên đủ điều kiện
@@ -47,6 +52,7 @@ Chúng ta sẽ hỗ trợ lẫn nhau giữa các học viên và từ cộng đ�
 - Hỗ trợ học viên apply trở thành AWS Community Builder với nhiều ưu đãi
 
 **Mình bị mắc kẹt nhiều bước trong lúc thực hành? Mình không hiểu các bước thực hành?**
+
 Do giao diện và tính năng AWS thường xuyên được cập nhật, việc cập nhật tài liệu được thực hiện bởi đội ngũ tình nguyện viên thường diễn ra 2 lần 1 năm nên sẽ luôn có lỗi không lường trước được trong quá trình thực hành. Trong quá trình thực hành, học viên có thể nhận được hỗ trợ từ đội ngũ tình nguyện viên và cộng đồng AWS Study Group.
 
 ![First Cloud Journey ](/images/Cloud-Journey-Team.jpg?width=40pc)

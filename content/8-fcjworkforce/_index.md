@@ -15,9 +15,11 @@ The main goal of FCJ Workforce is to build a high-quality AWS builder team for V
 
 ### Frequently Asked Questions (FAQ)
 **When does the program start and end?**
+
 FCJ Workforce usually has 2 major enrollment periods per year, in January and July. Each course lasts 6 months. However, students can continue learning and interacting with the community indefinitely after the official course ends.
 
 **What does the program curriculum include?**
+
 The program includes:
 
 - Basic theoretical knowledge about AWS
@@ -26,15 +28,18 @@ The program includes:
 - Developing soft skills such as networking, sharing, documentation writing, presentation, teamwork, and commitment 
 
 **Does the program charge tuition or have any costs?**
+
 FCJ Workforce is a non-profit program, so there is no tuition fee. 
 You will need to invest in the following costs:
 - Uniform cost: 250,000 VND (Coolmate)
 - Practice cost: estimated at about 500,000 VND/month (if managing AWS account well) Is the program online or offline? The program is self-paced. Students can learn at a pace suitable for themselves. We will support each other among students and from the AWS Study Group community.
 
 **What are the conditions for completing the program?**
+
 To graduate, you will need to build at least 5 quality hands-on workshops to demonstrate your AWS capabilities. In addition, you will also need to ensure completion of all video content and basic practical exercises.
 
 **Does the program guarantee outcomes upon completion?** 
+
 The volunteer team can support you with the following to increase job search and competitiveness for graduates:
 
 - Support internship stamps for students
@@ -43,6 +48,7 @@ The volunteer team can support you with the following to increase job search and
 - Support students in applying to become AWS Community Builders with many benefits 
 
 **I'm stuck on many steps during practice? I don't understand the practice steps?**
+
 Due to frequent updates of AWS interface and features, document updates are carried out by the volunteer team usually twice a year, so there will always be unforeseen errors during practice. During practice, students can receive support from the volunteer team and the AWS Study Group community.
 
 ![First Cloud Journey ](/images/Cloud-Journey-Team.jpg?width=40pc)
