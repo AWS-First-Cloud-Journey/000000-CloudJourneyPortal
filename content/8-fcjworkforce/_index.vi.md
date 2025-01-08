@@ -77,7 +77,7 @@ Quản lý chi phí account cá nhân là bước đầu tiên chúng ta cần n
 
 **Chương trình online hay offline?**
 
-Chương trình theo hình thức tự học (self-paced) với lộ trình và nội dung đã được chuẩn bị sẵn trên nền tảng online. Với các bài thực thành, các bạn sẽ thực hành trên tài khoản AWS cá nhân.Các bạn học viên có thể học theo tốc độ phù hợp với bản thân.
+Chương trình theo hình thức tự học (self-paced) với lộ trình và nội dung đã được chuẩn bị sẵn trên nền tảng online. Với các bài thực hành, các bạn sẽ thực hành trên tài khoản AWS cá nhân.Các bạn học viên có thể học theo tốc độ phù hợp với bản thân.
 Hàng tháng nhóm sẽ tổ chức các sự kiện offline meetup để các bạn có thể làm speaker và chia sẻ những nghiên cứu hoặc side project mới của mình.
 
 **Điều kiện hoàn tất chương trình là gì?**
