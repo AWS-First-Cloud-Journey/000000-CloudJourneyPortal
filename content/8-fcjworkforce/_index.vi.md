@@ -28,6 +28,8 @@ Chương trình luôn cố gắng để hỗ trợ và đồng hành được v�
 - Có thể tham gia học tập trong 6 tháng.
 - Có tinh thần tự học và chia sẻ với cộng đồng.
 
+![First Cloud Journey ](/images/FCJ-2024-2.jpg?width=40pc)
+
 **Làm sao nếu không đăng ký được tài khoản AWS?**
 
 Một số vấn đề thường gặp khi đăng ký tài khoản AWS và cách giải quyết:

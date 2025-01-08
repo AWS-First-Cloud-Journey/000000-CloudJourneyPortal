@@ -28,6 +28,8 @@ The program always strives to support and accompany as many participants as poss
 - Be able to participate in learning for 6 months.
 - Have a spirit of self-study and willingness to share with the community.
 
+![First Cloud Journey ](/images/FCJ-2024-2.jpg?width=40pc)
+
 **What if you can't register for an AWS account?**
 
 Some common issues when registering for an AWS account and their solutions:
