@@ -28,6 +28,29 @@ Chương trình luôn cố gắng để hỗ trợ và đồng hành được v�
 - Có thể tham gia học tập trong 6 tháng.
 - Có tinh thần tự học và chia sẻ với cộng đồng.
 
+**Làm sao nếu không đăng ký được tài khoản AWS?**
+
+Một số vấn đề thường gặp khi đăng ký tài khoản AWS và cách giải quyết:
+- Thẻ không hỗ trợ giao dịch quốc tế:
+    - Sử dụng thẻ credit/debit có hỗ trợ thanh toán quốc tế
+    - Có thể dùng thẻ Visa/Master ảo từ các ví điện tử uy tín
+- Báo lỗi địa chỉ không hợp lệ:
+    - Điền chính xác địa chỉ theo format yêu cầu
+    - Tránh sử dụng ký tự đặc biệt và dấu tiếng Việt
+    - Dùng số điện thoại chính chủ
+- Lỗi xác thực thanh toán:
+    - Kiểm tra số dư khả dụng trong thẻ (thường cần $1 để verify)
+    - Liên hệ ngân hàng để mở khóa giao dịch quốc tế
+- Các trường hợp khác:
+    - Liên hệ mentor hoặc AWS Support để được hỗ trợ
+    - Tham khảo hướng dẫn chi tiết trong AWS Study Group
+1. Đăng ký tài khoản không được do lỗi số điện thoại. Tham khảo: https://www.facebook.com/groups/awsstudygroupfcj/posts/1444755066289461/
+2. Đăng ký tài khoản không được do lỗi thẻ. Tham khảo: https://www.facebook.com/groups/awsstudygroupfcj/posts/1435853463846288/
+3. Chia sẻ kinh nghiệm xác thực tài khoản AWS. Tham khảo: https://www.facebook.com/groups/awsstudygroupfcj/posts/1643731206391845/
+- Tạo tài khoản: https://000001.awsstudygroup.com/
+- Tạo case support: https://000009.awsstudygroup.com/
+- Tạo billing alert: https://000007.awsstudygroup.com/
+
 **Nội dung chương trình học có những gì?**
 
 Chương trình bao gồm:
@@ -39,7 +62,7 @@ Chương trình bao gồm:
 **Chương trình có thu học phí hay mất chi phí gì không?**
 
 FCJ Workforce là chương trình phi lợi nhuận nên không có học phí.
-Các bạ sẽ cần đầu tư một số chi phí sau :
+Các bạn sẽ cần đầu tư một số chi phí sau :
 - Chi phí áo đồng phục: **250,000 VND** (Coolmate)
 - Chi phí thực hành: ước tính khoảng **500,000 VND/tháng** (nếu quản lý tài khoản AWS tốt)
 

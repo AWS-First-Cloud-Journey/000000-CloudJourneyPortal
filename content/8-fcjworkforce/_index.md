@@ -18,6 +18,34 @@ The main goal of FCJ Workforce is to build a high-quality AWS builder team for V
 
 FCJ Workforce usually has 2 major enrollment periods per year, in January and July. Each course lasts 6 months. However, students can continue learning and interacting with the community indefinitely after the official course ends.
 
+**What are the conditions to participate in the program?**
+
+The program always strives to support and accompany as many participants as possible. However, due to increasingly high job requirements, please ensure that you meet or clearly understand the following conditions to participate:
+
+- Have basic knowledge of programming and the IT field. (If you're from a different field, it may take 1 to 1.5 years to learn the fundamentals)
+- Have a personal computer for practice.
+- Be able to create a personal AWS account.
+- Be able to participate in learning for 6 months.
+- Have a spirit of self-study and willingness to share with the community.
+
+**What if you can't register for an AWS account?**
+
+Some common issues when registering for an AWS account and their solutions:
+
+- Card doesn't support international transactions:
+    - Use a credit/debit card that supports international payments
+    - You can use virtual Visa/Master cards from reputable e-wallets
+- Invalid address:
+    - Fill in the address accurately according to the required format
+    - Avoid using special characters and Vietnamese accents
+    - Use your personal phone number
+- Payment verification error:
+    - Check the available balance on the card (usually $1 is needed for verification)
+    - Contact your bank to unlock international transactions
+- Other cases:
+    - Contact a mentor or AWS Support for assistance
+    - Refer to detailed guidelines in the AWS Study Group
+
 **What does the program curriculum include?**
 
 The program includes:
