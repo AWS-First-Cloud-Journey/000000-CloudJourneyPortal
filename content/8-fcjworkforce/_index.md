@@ -31,8 +31,14 @@ The program includes:
 
 FCJ Workforce is a non-profit program, so there is no tuition fee. 
 You will need to invest in the following costs:
-- Uniform cost: 250,000 VND (Coolmate)
-- Practice cost: estimated at about 500,000 VND/month (if managing AWS account well) Is the program online or offline? The program is self-paced. Students can learn at a pace suitable for themselves. We will support each other among students and from the AWS Study Group community.
+- Uniform cost: **250,000 VND** (Coolmate)
+- Practice cost: estimated at about **500,000 VND/month** (if managing AWS account well) Is the program online or offline? The program is self-paced. Students can learn at a pace suitable for themselves. We will support each other among students and from the AWS Study Group community.
+
+**Is the program online or offline?**
+
+The program follows a self-paced learning format with a pre-prepared curriculum and content available on an online platform. For practical exercises, you will practice using your personal AWS account. Students can learn at a pace that suits their individual needs.
+
+Monthly offline meetup events will be organized where participants can act as speakers and share their new research or side projects.
 
 **What are the conditions for completing the program?**
 

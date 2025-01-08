@@ -36,8 +36,8 @@ Các bạ sẽ cần đầu tư một số chi phí sau :
 
 **Chương trình online hay offline?**
 
-Chương trình theo hình thức tự học (self-paced).Các bạn học viên có thể học theo tốc độ phù hợp với bản thân
-Chúng ta sẽ hỗ trợ lẫn nhau giữa các học viên và từ cộng đồng AWS Study Group.
+Chương trình theo hình thức tự học (self-paced) với lộ trình và nội dung đã được chuẩn bị sẵn trên nền tảng online. Với các bài thực thành, các bạn sẽ thực hành trên tài khoản AWS cá nhân.Các bạn học viên có thể học theo tốc độ phù hợp với bản thân.
+Hàng tháng nhóm sẽ tổ chức các sự kiện offline meetup để các bạn có thể làm speaker và chia sẻ những nghiên cứu hoặc side project mới của mình.
 
 **Điều kiện hoàn tất chương trình là gì?**
 
