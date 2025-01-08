@@ -34,6 +34,15 @@ You will need to invest in the following costs:
 - Uniform cost: **250,000 VND** (Coolmate)
 - Practice cost: estimated at about **500,000 VND/month** (if managing AWS account well) Is the program online or offline? The program is self-paced. Students can learn at a pace suitable for themselves. We will support each other among students and from the AWS Study Group community.
 
+**How to avoid incurring costs when using AWS?**
+
+Managing personal account costs is the first step we need to master when wanting to make cloud computing our strength. When participating in the program, you will:
+
+- Guidance on how to set up billing alerts
+- Have access to cost optimization documentation
+- Receive reviews and advice on cost-saving methods from mentors (AWS Well-Architected)
+- Be provided with AWS free tier and credits (through event-based activities)"
+
 **Is the program online or offline?**
 
 The program follows a self-paced learning format with a pre-prepared curriculum and content available on an online platform. For practical exercises, you will practice using your personal AWS account. Students can learn at a pace that suits their individual needs.
@@ -44,6 +53,10 @@ Monthly offline meetup events will be organized where participants can act as sp
 
 To graduate, you will need to build at least 5 quality hands-on workshops to demonstrate your AWS capabilities. In addition, you will also need to ensure completion of all video content and basic practical exercises.
 
+**Do graduates receive a certificate?**
+
+You will receive a certificate of completion for the FCJ Workforce program if you meet the completion requirements mentioned above. Additionally, you will be supported in preparing for and guided through taking AWS certifications that serve your career goals.
+
 **Does the program guarantee outcomes upon completion?** 
 
 The volunteer team can support you with the following to increase job search and competitiveness for graduates:
@@ -52,6 +65,16 @@ The volunteer team can support you with the following to increase job search and
 - Priority job referrals at AWS partners and customers for qualified students
 - Provide reference letters
 - Support students in applying to become AWS Community Builders with many benefits 
+
+**What networking opportunities will you have?**
+
+By participating in the program, you will have many opportunities to connect through:
+
+- Joining the AWS Study Group community with over 41,000 members.
+- Connecting with AWS expert mentors and the volunteer team.
+- Participating in monthly offline and online community events (at least once a month).
+- Opportunities to meet and learn from previous cohorts (Champions from previous seasons).
+- Support for students to apply to become AWS Community Builders, with opportunities to connect with AWS experts globally.
 
 **I'm stuck on many steps during practice? I don't understand the practice steps?**
 

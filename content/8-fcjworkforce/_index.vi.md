@@ -19,6 +19,15 @@ Mục tiêu chính của FCJ Workforce là xây dựng một đội ngũ AWS bui
 
 FCJ Workforce thường có 2 đợt tuyển sinh lớn trong năm, vào tháng 1 và tháng 7. Mỗi khóa học kéo dài 6 tháng. Tuy nhiên, học viên có thể tiếp tục học tập và giao lưu với cộng đồng không giới hạn thời gian sau khi kết thúc khóa chính thức.
 
+**Điều kiện để tham gia chương trình là gì?** 
+
+Chương trình luôn cố gắng để hỗ trợ và đồng hành được với nhiều bạn nhất, tuy nhiên vì yêu cầu công việc ngày  càng cao, hãy đảm bảo các bạn đáp ứng hoặc hiểu rõ các điều kiện dưới đây để tham gia:
+- Có kiến thức cơ bản về lập trình, ngành IT. ( Nếu bạn trái ngành, có thể mất 1 tới 1,5 năm để học nền tảng )
+- Có máy tính cá nhân để thực hành.
+- Có thể tạo tài khoản AWS cá nhân.
+- Có thể tham gia học tập trong 6 tháng.
+- Có tinh thần tự học và chia sẻ với cộng đồng.
+
 **Nội dung chương trình học có những gì?**
 
 Chương trình bao gồm:
@@ -34,6 +43,15 @@ Các bạ sẽ cần đầu tư một số chi phí sau :
 - Chi phí áo đồng phục: **250,000 VND** (Coolmate)
 - Chi phí thực hành: ước tính khoảng **500,000 VND/tháng** (nếu quản lý tài khoản AWS tốt)
 
+**Làm sao để tránh phát sinh chi phí bất ngờ khi sử dụng AWS?**
+
+Quản lý chi phí account cá nhân là bước đầu tiên chúng ta cần nắm rõ khi muốn biến điện toán đám mây trở thành thế mạnh của mình, khi tham gia chương trình các bạn sẽ được :
+
+- Hướng dẫn cách set up billing alert
+- Có tài liệu hướng dẫn tối ưu chi phí 
+- Mentor sẽ review và tư vấn cách tiết kiệm (AWS Well Architected)
+- Được cung cấp free tier và credits từ AWS (thông qua các hoạt động theo sự kiện)
+
 **Chương trình online hay offline?**
 
 Chương trình theo hình thức tự học (self-paced) với lộ trình và nội dung đã được chuẩn bị sẵn trên nền tảng online. Với các bài thực thành, các bạn sẽ thực hành trên tài khoản AWS cá nhân.Các bạn học viên có thể học theo tốc độ phù hợp với bản thân.
@@ -43,6 +61,10 @@ Hàng tháng nhóm sẽ tổ chức các sự kiện offline meetup để các b
 
 Để tốt nghiệp, các bạn sẽ cần xây dựng tối thiểu 5 workshop hands-on chất lượng để thể hiện năng lực AWS. Ngoài ra các bạn cũng sẽ cần đảm bảo hoàn thành toàn bộ nội dung video và bài thực hành cơ bản.
 
+**Học viên có nhận được chứng chỉ không?**
+
+Bạn sẽ nhận được chứng nhận hoàn thành chương trình **FCJ Workforce** nếu đáp ứng đủ điều kiện hoàn tất bên trên. Ngoài ra bạn sẽ được hỗ trợ chuẩn bị và hướng dẫn thi các chứng chỉ AWS phục vụ cho định hướng nghề nghiệp của bạn.
+
 **Chương trình có đảm bảo đầu ra khi hoàn tất không?**
 
 Đội ngũ tình nguyện có thể hỗ trợ các bạn những việc sau để tăng khả năng tìm kiếm và cạnh tranh việc làm cho các bạn tốt nghiệp:
@@ -50,6 +72,16 @@ Hàng tháng nhóm sẽ tổ chức các sự kiện offline meetup để các b
 - Ưu tiên giới thiệu việc làm tại các đối tác và khách hàng của AWS cho học viên đủ điều kiện
 - Cung cấp thư giới thiệu (refer letter)
 - Hỗ trợ học viên apply trở thành AWS Community Builder với nhiều ưu đãi
+
+**Bạn sẽ có những cơ hội kết nối nào?**
+
+Tham gia chương trình các bạn sẽ có nhiều cơ hội kết nối thông qua :
+
+- Tham gia cộng đồng AWS Study Group với hơn 41,000 thành viên.
+- Kết nối với các chuyên gia AWS mentor và đội ngũ tình nguyện viên.
+- Tham gia các sự kiện offline và online của cộng đồng hàng tháng (mỗi tháng ít nhất 1 lần).
+- Cơ hội gặp gỡ và học hỏi từ các khóa trước (Champion các mùa trước).
+- Hỗ trợ học viên apply trở thành AWS Community Builder với cơ hội để kết nối tới các chuyên gia AWS toàn cầu.
 
 **Mình bị mắc kẹt nhiều bước trong lúc thực hành? Mình không hiểu các bước thực hành?**
 
