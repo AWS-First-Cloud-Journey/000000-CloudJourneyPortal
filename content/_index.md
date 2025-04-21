@@ -46,6 +46,10 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
   - [VM Migration with **AWS VM Import/Export**](https://000014.awsstudygroup.com)
   - [Database Migration with **AWS Database Migration Service (DMS)** and **Schema Conversion Tool (SCT)**](https://000043.awsstudygroup.com)
   - [Disaster Recovery with **AWS Elastic Disaster Recovery**](https://000100.awsstudygroup.com)
+  - [**AWS Migration Hub** (Coming Soon)](https://000142.awsstudygroup.com)
+  - [**AWS Application Migration Service** (Coming Soon)](https://000143.awsstudygroup.com)
+  - [**AWS Migration Evaluator** (Coming Soon)](https://000144.awsstudygroup.com)
+  - [**AWS Application Discovery Service** (Coming Soon)](https://000145.awsstudygroup.com)
   ---
 + [**Optimizing the system on AWS**](3-optimize/)
 
@@ -69,6 +73,9 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [Snapshot Automation with **Amazon EBS Data Lifecycle Manager**](https://000088.awsstudygroup.com)
     + [Anomaly Detection for **EBS Backups**](https://000089.awsstudygroup.com)
     + [Development Environment with **AWS Toolkit for VS Code**](https://000087.awsstudygroup.com)
+    + [**Internet Traffic Monitoring** with **Amazon CloudWatch Internet Monitor** (Coming Soon)](https://000155.awsstudygroup.com)
+    + [**AWS Resource Explorer** (Coming Soon)](https://000153.awsstudygroup.com)
+    + [**AWS Control Tower** (Coming Soon)](https://000154.awsstudygroup.com)
 
   - **Security**
     + [Identity Federation with **AWS Single Sign-On**](https://000012.awsstudygroup.com)
@@ -85,6 +92,9 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [Systems Patching with **EC2 Image Builder**](https://000099.awsstudygroup.com)
     + [Cross-Domain Authentication with **Amazon Cognito**](https://000141.awsstudygroup.com)
     + [**S3 Security Best Practices**](https://000069.awsstudygroup.com)
+    + [**ALB Authentication** with **Amazon Cognito** (Coming Soon)](https://000157.awsstudygroup.com)
+    + [**AWS Network Firewall** (Coming Soon)](https://000158.awsstudygroup.com)
+    + [**AWS Config** (Coming Soon)](https://000159.awsstudygroup.com)
   
   - **Reliability**
     + [Data Protection with **AWS Backup**](https://000013.awsstudygroup.com)
@@ -96,6 +106,9 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [**Windows Server Failover Clustering** on AWS](https://100002.awsstudygroup.com)
     + [**SQL Server High Availability** on AWS (2019)](https://100003.awsstudygroup.com)
     + [**SQL Server High Availability** on AWS (2022)](https://100004.awsstudygroup.com)
+    + [**AWS Resilience Hub** (Coming Soon)](https://000146.awsstudygroup.com)
+    + [**Amazon RDS Proxy** (Coming Soon)](https://000147.awsstudygroup.com)
+    + [**Amazon EventBridge** (Coming Soon)](https://000148.awsstudygroup.com)
     
   - **Performance**
     + [Containerization with **Docker**](https://000015.awsstudygroup.com)
@@ -109,11 +122,16 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     + [Building Advanced Applications with **Amazon DynamoDB**](https://000039.awsstudygroup.com)
     + [Workflow Orchestration with **AWS Step Functions**](https://000047.awsstudygroup.com)
     + [**Storage Performance** Workshop](https://000068.awsstudygroup.com)
+    + [**AWS X-Ray** Advanced Tracing (Coming Soon)](https://000149.awsstudygroup.com)
+    + [**AWS CodeBuild** (Coming Soon)](https://000150.awsstudygroup.com)
+    + [**AWS CodeDeploy** (Coming Soon)](https://000151.awsstudygroup.com)
 
   - **Cost Optimization**
     + [Cost Savings with **Savings Plans and Reserved Instances**](https://000042.awsstudygroup.com)
     + [Cost Visualization and Analytics](https://000034.awsstudygroup.com)
     + [Cost Data Analysis with **AWS Glue and Amazon Athena**](https://000040.awsstudygroup.com)
+    + [**AWS Cost Explorer** Advanced Analysis (Coming Soon)](https://000156.awsstudygroup.com)
+    + [**AWS Compute Optimizer** (Coming Soon)](https://000160.awsstudygroup.com)
     
   ---
 + [**Application Modernization on AWS**](4-mordenize/)
@@ -151,14 +169,21 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
   - **Serverless Web App Workshop**
     - [Building Serverless APIs](https://000066.awsstudygroup.com/)
     - [Serverless Chat Application](https://000117.awsstudygroup.com/)
+    - [**Amazon SES** Integration (Coming Soon)](https://000156.awsstudygroup.com)
+    - [**Serverless Reporting System** (Coming Soon)](https://000147.awsstudygroup.com)
     
   - **Elastic Beanstalk Workshop**
     - [Deploying Node.js Applications](https://000112.awsstudygroup.com/)
     - [CI/CD with **Elastic Beanstalk and CDK Pipelines**](https://000113.awsstudygroup.com/)
+    - [**Blue/Green Deployments** with Elastic Beanstalk (Coming Soon)](https://000109.awsstudygroup.com)
 
   - **WordPress on AWS**
     - [WordPress Architecture on AWS](https://000021.awsstudygroup.com)
     - [Running WordPress on Amazon EC2](https://000091.awsstudygroup.com) 
+    
+  - **Static Sites on AWS**
+    - [**Hugo Website Deployment** with **AWS Amplify** (Coming Soon)](https://000143.awsstudygroup.com)
+    - [**CI/CD with GitHub Actions** for Static Sites (Coming Soon)](https://000144.awsstudygroup.com)
     
 ---
 + [**Container Services on AWS**](5-container/)
@@ -169,40 +194,57 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     - [Containerization with **Amazon ECS and AWS Fargate**](https://000067.awsstudygroup.com)
     - [Infrastructure as Code for **ECS with CDK**](https://000118.awsstudygroup.com)
     - [CI/CD Pipeline for **ECS Applications**](https://000152.awsstudygroup.com)
+    - [**Building Applications on Amazon ECS** (Coming Soon)](https://000108.awsstudygroup.com)
+    - [**Blue/Green Deployments** with ECS (Coming Soon)](https://000109.awsstudygroup.com)
 
   - **Amazon EKS Workshop**
     - [Getting Started with **Amazon EKS**](https://000126.awsstudygroup.com)
     - [Infrastructure as Code with **EKS Blueprints for CDK**](https://000065.awsstudygroup.com)
     - [CI/CD for **EKS Applications**](https://000062.awsstudygroup.com)
     - [Deploying Your First Application to **Amazon EKS**](https://000161.awsstudygroup.com)
+    - [**Terraform** with **Amazon EKS** (Coming Soon)](https://000160.awsstudygroup.com)
     
   - **Red Hat OpenShift on AWS**
     - [**Red Hat OpenShift Service on AWS (ROSA)**](https://000071.awsstudygroup.com)
 
 ---
 + [**Data Analytics Services on AWS**](6-dataandanalytic/)
-  - [**Data Lake Fundamentals** on AWS](https://000035.awsstudygroup.com)
-  - [Building a Data Lake with Your Own Data](https://000070.awsstudygroup.com)
-  - [Data Analytics Services Overview](https://000072.awsstudygroup.com)
-  - [Business Intelligence with **Amazon QuickSight**](https://000073.awsstudygroup.com)
-  - [**Data Engineering Immersion Day**](https://000105.awsstudygroup.com)
-  - [Serverless Analytics with **Amazon Athena**](https://000106.awsstudygroup.com)
-  - [PostgreSQL Workshop Series](https://000114.awsstudygroup.com)
-  - [Advanced PostgreSQL on AWS - Part 1](https://000115.awsstudygroup.com)
-  - [Advanced PostgreSQL on AWS - Part 2](https://000116.awsstudygroup.com)
+  - **Data Lake**
+    - [**Data Lake Fundamentals** on AWS](https://000035.awsstudygroup.com)
+    - [Building a Data Lake with Your Own Data](https://000070.awsstudygroup.com)
+    - [**AWS Serverless Data Lake Jumpstart** (Coming Soon)](https://000110.awsstudygroup.com)
+    - [**Data Lake with Change Data Capture** (Coming Soon)](https://000159.awsstudygroup.com)
+
+  - **Analytics & Business Intelligence**
+    - [Data Analytics Services Overview](https://000072.awsstudygroup.com)
+    - [Business Intelligence with **Amazon QuickSight**](https://000073.awsstudygroup.com)
+    - [**Data Engineering Immersion Day**](https://000105.awsstudygroup.com)
+    - [Serverless Analytics with **Amazon Athena**](https://000106.awsstudygroup.com)
+    - [PostgreSQL Workshop Series](https://000114.awsstudygroup.com)
+    - [Advanced PostgreSQL on AWS - Part 1](https://000115.awsstudygroup.com)
+    - [Advanced PostgreSQL on AWS - Part 2](https://000116.awsstudygroup.com)
 
 ---
 + [**AI/ML Services on AWS**](7-aimlservice/)
-  - [Machine Learning with **Amazon SageMaker**](https://000200.awsstudygroup.com)
-  - [**SageMaker Immersion Day**](https://000200.awsstudygroup.com) 
-  - [Intelligent Search with **Amazon Kendra and Rekognition**](https://000201.awsstudygroup.com)
+  - **Machine Learning Essentials**
+    - [Machine Learning with **Amazon SageMaker**](https://000200.awsstudygroup.com)
+    - [**SageMaker Immersion Day**](https://000200.awsstudygroup.com) 
+    - [Intelligent Search with **Amazon Kendra and Rekognition**](https://000201.awsstudygroup.com)
+    - [**Architecture Diagram Search** with Kendra and Rekognition (Coming Soon)](https://000201.awsstudygroup.com)
   
   - **Generative AI on AWS** (Coming Soon)
-    - Foundation Models with Amazon Bedrock
-    - Agents Development with Amazon Bedrock
-    - RAG Pattern Implementation
-    - AI-powered Search and Conversational Applications
+    - [Foundation Models with **Amazon Bedrock**](https://000250.awsstudygroup.com)
+    - [Building Agents with **Amazon Bedrock**](https://000251.awsstudygroup.com)
+    - [RAG Pattern Implementation](https://000252.awsstudygroup.com)
+    - [AI-powered Search and Conversational Applications](https://000253.awsstudygroup.com)
+    - [**Multi-Modal Foundation Models**](https://000254.awsstudygroup.com)
+    - [**Fine-Tuning LLMs** with Amazon SageMaker](https://000255.awsstudygroup.com)
   
 ---
 + [**FCJ Workforce**](8-fcjworkforce)
-  - [**Cloud Quest** - Cloud Citizen](https://000300.awsstudygroup.com) 
+  - **AWS Training & Certification**
+    - [**Cloud Quest** - Cloud Citizen](https://000300.awsstudygroup.com)
+    - [**AWS Cloud Practitioner** Essentials (Coming Soon)](https://000301.awsstudygroup.com)
+    - [**AWS Solutions Architect** Associate (Coming Soon)](https://000302.awsstudygroup.com)
+    - [**AWS Developer** Associate (Coming Soon)](https://000303.awsstudygroup.com)
+    - [**AWS SysOps Administrator** Associate (Coming Soon)](https://000304.awsstudygroup.com) 

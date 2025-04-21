@@ -47,6 +47,10 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - [Di chuyển máy ảo với **AWS VM Import/Export**](https://000014.awsstudygroup.com/vi/)
   - [Di chuyển cơ sở dữ liệu với **AWS Database Migration Service (DMS)** và **Schema Conversion Tool (SCT)**](https://000043.awsstudygroup.com/vi/)
   - [Phục hồi sau thảm họa với **AWS Elastic Disaster Recovery**](https://000100.awsstudygroup.com/vi/)
+  - [**AWS Migration Hub** (Sắp ra mắt)](https://000142.awsstudygroup.com/vi/)
+  - [**AWS Application Migration Service** (Sắp ra mắt)](https://000143.awsstudygroup.com/vi/)
+  - [**AWS Migration Evaluator** (Sắp ra mắt)](https://000144.awsstudygroup.com/vi/)
+  - [**AWS Application Discovery Service** (Sắp ra mắt)](https://000145.awsstudygroup.com/vi/)
   ---
 + [**Tối ưu hệ thống trên AWS**](3-optimize/)
 
@@ -70,6 +74,9 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Tự động hóa snapshot với **Amazon EBS Data Lifecycle Manager**](https://000088.awsstudygroup.com/vi/)
     + [Phát hiện bất thường cho **EBS Backups**](https://000089.awsstudygroup.com/vi/)
     + [Môi trường phát triển với **AWS Toolkit for VS Code**](https://000087.awsstudygroup.com/vi/)
+    + [**Giám sát lưu lượng internet** với **Amazon CloudWatch Internet Monitor** (Sắp ra mắt)](https://000155.awsstudygroup.com/vi/)
+    + [**AWS Resource Explorer** (Sắp ra mắt)](https://000153.awsstudygroup.com/vi/)
+    + [**AWS Control Tower** (Sắp ra mắt)](https://000154.awsstudygroup.com/vi/)
 
   - **Bảo mật**
     + [Liên kết danh tính với **AWS Single Sign-On**](https://000012.awsstudygroup.com/vi/)
@@ -86,6 +93,9 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Vá lỗi hệ thống với **EC2 Image Builder**](https://000099.awsstudygroup.com/vi/)
     + [Xác thực liên miền với **Amazon Cognito**](https://000141.awsstudygroup.com/vi/)
     + [**Các phương pháp bảo mật tốt nhất cho S3**](https://000069.awsstudygroup.com/vi/)
+    + [**Xác thực ALB** với **Amazon Cognito** (Sắp ra mắt)](https://000157.awsstudygroup.com/vi/)
+    + [**AWS Network Firewall** (Sắp ra mắt)](https://000158.awsstudygroup.com/vi/)
+    + [**AWS Config** (Sắp ra mắt)](https://000159.awsstudygroup.com/vi/)
   
   - **Độ tin cậy**
     + [Bảo vệ dữ liệu với **AWS Backup**](https://000013.awsstudygroup.com/vi/)
@@ -97,6 +107,9 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [**Cụm chịu lỗi Windows Server** trên AWS](https://100002.awsstudygroup.com/vi/)
     + [**SQL Server tính sẵn sàng cao** trên AWS (2019)](https://100003.awsstudygroup.com/vi/)
     + [**SQL Server tính sẵn sàng cao** trên AWS (2022)](https://100004.awsstudygroup.com/vi/)
+    + [**AWS Resilience Hub** (Sắp ra mắt)](https://000146.awsstudygroup.com/vi/)
+    + [**Amazon RDS Proxy** (Sắp ra mắt)](https://000147.awsstudygroup.com/vi/)
+    + [**Amazon EventBridge** (Sắp ra mắt)](https://000148.awsstudygroup.com/vi/)
     
   - **Hiệu năng**
     + [Sử dụng container với **Docker**](https://000015.awsstudygroup.com/vi/)
@@ -110,11 +123,16 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     + [Xây dựng ứng dụng nâng cao với **Amazon DynamoDB**](https://000039.awsstudygroup.com/vi/)
     + [Điều phối quy trình với **AWS Step Functions**](https://000047.awsstudygroup.com/vi/)
     + [Workshop **Hiệu suất lưu trữ**](https://000068.awsstudygroup.com/vi/)
+    + [**AWS X-Ray** Truy vết nâng cao (Sắp ra mắt)](https://000149.awsstudygroup.com/vi/)
+    + [**AWS CodeBuild** (Sắp ra mắt)](https://000150.awsstudygroup.com/vi/)
+    + [**AWS CodeDeploy** (Sắp ra mắt)](https://000151.awsstudygroup.com/vi/)
 
   - **Tối ưu chi phí**
     + [Tiết kiệm chi phí với **Savings Plans và Reserved Instances**](https://000042.awsstudygroup.com/vi/)
     + [Trực quan hóa và phân tích chi phí](https://000034.awsstudygroup.com/vi/)
     + [Phân tích dữ liệu chi phí với **AWS Glue và Amazon Athena**](https://000040.awsstudygroup.com/vi/)
+    + [**AWS Cost Explorer** Phân tích nâng cao (Sắp ra mắt)](https://000156.awsstudygroup.com/vi/)
+    + [**AWS Compute Optimizer** (Sắp ra mắt)](https://000160.awsstudygroup.com/vi/)
   ---
 + [**Hiện đại hóa ứng dụng trên AWS**](4-mordenize/)
 
@@ -154,14 +172,21 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
   - **Workshop Ứng dụng Web Serverless**
     - [Xây dựng API Serverless](https://000066.awsstudygroup.com/vi/)
     - [Ứng dụng chat Serverless](https://000117.awsstudygroup.com/vi/)
+    - [Tích hợp **Amazon SES** (Sắp ra mắt)](https://000156.awsstudygroup.com/vi/)
+    - [**Hệ thống báo cáo Serverless** (Sắp ra mắt)](https://000147.awsstudygroup.com/vi/)
     
   - **Workshop Elastic Beanstalk**
     - [Triển khai ứng dụng Node.js](https://000112.awsstudygroup.com/vi/)
     - [CI/CD với **Elastic Beanstalk và CDK Pipelines**](https://000113.awsstudygroup.com/vi/)
+    - [**Triển khai Blue/Green** với Elastic Beanstalk (Sắp ra mắt)](https://000109.awsstudygroup.com/vi/)
 
   - **WordPress trên AWS**
     - [Kiến trúc WordPress trên AWS](https://000021.awsstudygroup.com/vi/)
     - [Chạy WordPress trên Amazon EC2](https://000091.awsstudygroup.com/vi/) 
+    
+  - **Trang web tĩnh trên AWS**
+    - [**Triển khai trang web Hugo** với **AWS Amplify** (Sắp ra mắt)](https://000143.awsstudygroup.com/vi/)
+    - [**CI/CD với GitHub Actions** cho trang web tĩnh (Sắp ra mắt)](https://000144.awsstudygroup.com/vi/)
 ---
 + [**Các dịch vụ về Container trên AWS**](5-container/)
   - **Amazon Lightsail Containers**
@@ -171,40 +196,57 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     - [Container hóa với **Amazon ECS và AWS Fargate**](https://000067.awsstudygroup.com/vi/)
     - [Hạ tầng dưới dạng mã cho **ECS với CDK**](https://000118.awsstudygroup.com/vi/)
     - [Pipeline CI/CD cho **ứng dụng ECS**](https://000152.awsstudygroup.com/vi/)
+    - [**Xây dựng ứng dụng trên Amazon ECS** (Sắp ra mắt)](https://000108.awsstudygroup.com/vi/)
+    - [**Triển khai Blue/Green** với ECS (Sắp ra mắt)](https://000109.awsstudygroup.com/vi/)
 
   - **Workshop Amazon EKS**
     - [Bắt đầu với **Amazon EKS**](https://000126.awsstudygroup.com/vi/)
     - [Hạ tầng dưới dạng mã với **EKS Blueprints for CDK**](https://000065.awsstudygroup.com/vi/)
     - [CI/CD cho **ứng dụng EKS**](https://000062.awsstudygroup.com/vi/)
     - [Triển khai ứng dụng đầu tiên của bạn lên **Amazon EKS**](https://000161.awsstudygroup.com/vi/)
+    - [**Terraform** với **Amazon EKS** (Sắp ra mắt)](https://000160.awsstudygroup.com/vi/)
     
   - **Red Hat OpenShift trên AWS**
     - [**Red Hat OpenShift Service trên AWS (ROSA)**](https://000071.awsstudygroup.com/vi/)
 
 ---
 + [**Các dịch vụ về Data Analytics trên AWS**](6-dataandanalytic/)
-  - [**Cơ bản về Data Lake** trên AWS](https://000035.awsstudygroup.com/vi/)
-  - [Xây dựng Data Lake với dữ liệu của riêng bạn](https://000070.awsstudygroup.com/vi/)
-  - [Tổng quan về dịch vụ phân tích dữ liệu](https://000072.awsstudygroup.com/vi/)
-  - [Trí tuệ kinh doanh với **Amazon QuickSight**](https://000073.awsstudygroup.com/vi/)
-  - [**Data Engineering Immersion Day**](https://000105.awsstudygroup.com/vi/)
-  - [Phân tích dữ liệu serverless với **Amazon Athena**](https://000106.awsstudygroup.com/vi/)
-  - [Workshop PostgreSQL](https://000114.awsstudygroup.com/vi/)
-  - [PostgreSQL nâng cao trên AWS - Phần 1](https://000115.awsstudygroup.com/vi/)
-  - [PostgreSQL nâng cao trên AWS - Phần 2](https://000116.awsstudygroup.com/vi/)
+  - **Data Lake**
+    - [**Cơ bản về Data Lake** trên AWS](https://000035.awsstudygroup.com/vi/)
+    - [Xây dựng Data Lake với dữ liệu của riêng bạn](https://000070.awsstudygroup.com/vi/)
+    - [**AWS Serverless Data Lake Jumpstart** (Sắp ra mắt)](https://000110.awsstudygroup.com/vi/)
+    - [**Data Lake với Change Data Capture** (Sắp ra mắt)](https://000159.awsstudygroup.com/vi/)
+
+  - **Phân tích & Trí tuệ kinh doanh**
+    - [Tổng quan về dịch vụ phân tích dữ liệu](https://000072.awsstudygroup.com/vi/)
+    - [Trí tuệ kinh doanh với **Amazon QuickSight**](https://000073.awsstudygroup.com/vi/)
+    - [**Data Engineering Immersion Day**](https://000105.awsstudygroup.com/vi/)
+    - [Phân tích dữ liệu serverless với **Amazon Athena**](https://000106.awsstudygroup.com/vi/)
+    - [Workshop PostgreSQL](https://000114.awsstudygroup.com/vi/)
+    - [PostgreSQL nâng cao trên AWS - Phần 1](https://000115.awsstudygroup.com/vi/)
+    - [PostgreSQL nâng cao trên AWS - Phần 2](https://000116.awsstudygroup.com/vi/)
 
 ---
 + [**Các dịch vụ về AI/ML trên AWS**](7-aimlservice/)
-  - [Máy học với **Amazon SageMaker**](https://000200.awsstudygroup.com/vi/)
-  - [**SageMaker Immersion Day**](https://000200.awsstudygroup.com/vi/) 
-  - [Tìm kiếm thông minh với **Amazon Kendra và Rekognition**](https://000201.awsstudygroup.com/vi/)
+  - **Machine Learning cơ bản**
+    - [Máy học với **Amazon SageMaker**](https://000200.awsstudygroup.com/vi/)
+    - [**SageMaker Immersion Day**](https://000200.awsstudygroup.com/vi/) 
+    - [Tìm kiếm thông minh với **Amazon Kendra và Rekognition**](https://000201.awsstudygroup.com/vi/)
+    - [**Tìm kiếm sơ đồ kiến trúc** với Kendra và Rekognition (Sắp ra mắt)](https://000201.awsstudygroup.com/vi/)
   
   - **Generative AI trên AWS** (Sắp ra mắt)
-    - Mô hình nền tảng với Amazon Bedrock
-    - Phát triển Agent với Amazon Bedrock
-    - Triển khai mô hình RAG
-    - Tìm kiếm và ứng dụng hội thoại được hỗ trợ bởi AI
+    - [Mô hình nền tảng với **Amazon Bedrock**](https://000250.awsstudygroup.com/vi/)
+    - [Xây dựng Agent với **Amazon Bedrock**](https://000251.awsstudygroup.com/vi/)
+    - [Triển khai mô hình RAG](https://000252.awsstudygroup.com/vi/)
+    - [Tìm kiếm và ứng dụng hội thoại được hỗ trợ bởi AI](https://000253.awsstudygroup.com/vi/)
+    - [**Mô hình nền tảng đa phương thức (Multi-Modal)**](https://000254.awsstudygroup.com/vi/)
+    - [**Fine-Tuning mô hình LLM** với Amazon SageMaker](https://000255.awsstudygroup.com/vi/)
   
 ---
 + [**FCJ Workforce**](8-fcjworkforce)
-  - [**Cloud Quest** - Cloud Citizen](https://000300.awsstudygroup.com/vi/)
+  - **AWS Đào tạo & Chứng chỉ**
+    - [**Cloud Quest** - Cloud Citizen](https://000300.awsstudygroup.com/vi/)
+    - [**AWS Cloud Practitioner** Cơ bản (Sắp ra mắt)](https://000301.awsstudygroup.com/vi/)
+    - [**AWS Solutions Architect** Associate (Sắp ra mắt)](https://000302.awsstudygroup.com/vi/)
+    - [**AWS Developer** Associate (Sắp ra mắt)](https://000303.awsstudygroup.com/vi/)
+    - [**AWS SysOps Administrator** Associate (Sắp ra mắt)](https://000304.awsstudygroup.com/vi/)
