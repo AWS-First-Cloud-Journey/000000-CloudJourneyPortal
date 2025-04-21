@@ -239,6 +239,18 @@ All hands-on exercises are accompanied by detailed instructions and images. If y
     - [AI-powered Search and Conversational Applications](https://000253.awsstudygroup.com)
     - [**Multi-Modal Foundation Models**](https://000254.awsstudygroup.com)
     - [**Fine-Tuning LLMs** with Amazon SageMaker](https://000255.awsstudygroup.com)
+    
+  - **Amazon Q Series** (Coming Soon)
+    - [Getting Started with **Amazon Q Developer**](https://000260.awsstudygroup.com)
+    - [**AI-Assisted Coding** with Amazon Q](https://000261.awsstudygroup.com)
+    - [**Troubleshooting and Debugging** with Amazon Q](https://000262.awsstudygroup.com)
+    - [**Code Transformation and Modernization** with Amazon Q](https://000263.awsstudygroup.com)
+    - [**Amazon Q Business** for Enterprise Users](https://000264.awsstudygroup.com)
+    - [Security Features in **Amazon Q**](https://000265.awsstudygroup.com)
+    - [**Accelerate Mainframe Modernization** with Amazon Q Developer Transform](https://000266.awsstudygroup.com)
+    - [**Secure Your Code** With Amazon Q Developer](https://000267.awsstudygroup.com)
+    - [**Building Agentic Workflows** on AWS with Amazon Q](https://000268.awsstudygroup.com)
+    - [Building with **Generative AI** using PartyRock, Bedrock, and Amazon Q](https://000269.awsstudygroup.com)
   
 ---
 + [**FCJ Workforce**](8-fcjworkforce)

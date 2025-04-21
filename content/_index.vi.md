@@ -241,6 +241,18 @@ Tất cả các bài thực hành đều đính kèm hướng dẫn chi tiết b
     - [Tìm kiếm và ứng dụng hội thoại được hỗ trợ bởi AI](https://000253.awsstudygroup.com/vi/)
     - [**Mô hình nền tảng đa phương thức (Multi-Modal)**](https://000254.awsstudygroup.com/vi/)
     - [**Fine-Tuning mô hình LLM** với Amazon SageMaker](https://000255.awsstudygroup.com/vi/)
+    
+  - **Series Amazon Q** (Sắp ra mắt)
+    - [Bắt đầu với **Amazon Q Developer**](https://000260.awsstudygroup.com/vi/)
+    - [**Lập trình với sự hỗ trợ của AI** cùng Amazon Q](https://000261.awsstudygroup.com/vi/)
+    - [**Khắc phục sự cố và gỡ lỗi** với Amazon Q](https://000262.awsstudygroup.com/vi/)
+    - [**Chuyển đổi và hiện đại hóa mã** với Amazon Q](https://000263.awsstudygroup.com/vi/)
+    - [**Amazon Q Business** cho người dùng doanh nghiệp](https://000264.awsstudygroup.com/vi/)
+    - [Tính năng bảo mật trong **Amazon Q**](https://000265.awsstudygroup.com/vi/)
+    - [**Tăng tốc hiện đại hóa Mainframe** với Amazon Q Developer Transform](https://000266.awsstudygroup.com/vi/)
+    - [**Bảo mật mã nguồn** với Amazon Q Developer](https://000267.awsstudygroup.com/vi/)
+    - [**Xây dựng quy trình Agent** trên AWS với Amazon Q](https://000268.awsstudygroup.com/vi/)
+    - [Xây dựng ứng dụng **Generative AI** với PartyRock, Bedrock, và Amazon Q](https://000269.awsstudygroup.com/vi/)
   
 ---
 + [**FCJ Workforce**](8-fcjworkforce)
