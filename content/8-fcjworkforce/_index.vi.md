@@ -418,7 +418,7 @@ Do giao diện và tính năng AWS thường xuyên được cập nhật, việ
 
 Nếu bạn quan tâm và muốn trở thành thành viên của FCJ team, vui lòng đăng ký tại đây:
 
-https://pulse.aws/application/NJ8X4DBX
+https://pulse.aws/application/F7SJM8IP
 
-Thời gian nhận đăng ký cho chương trình FCJ Workforce 2025 - Mùa 1 sẽ đóng vào 15 tháng 2 2025.
+Applications will be accepted from 01-Aug-2025, to 30-Aug-2025.
 Email hướng dẫn tham gia sẽ được gửi cho các bạn sau khi thời hạn đăng ký kết thúc.

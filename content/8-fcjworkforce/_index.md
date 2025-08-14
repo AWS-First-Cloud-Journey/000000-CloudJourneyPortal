@@ -418,7 +418,7 @@ As AWS interface and features are frequently updated, documentation updates by t
 
 If you're interested and want to become a member of the FCJ team, please register here:
 
-https://pulse.aws/application/NJ8X4DBX
+https://pulse.aws/application/F7SJM8IP
 
-Registration for FCJ Workforce 2025 - Season 1 will close on February 15, 2025.
+Applications will be accepted from 01-Aug-2025, to 30-Aug-2025.
 Participation guidance emails will be sent after the registration deadline.
