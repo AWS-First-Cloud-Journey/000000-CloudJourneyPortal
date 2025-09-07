@@ -1,0 +1,262 @@
+Watching for changes in /home/ubuntu/aws-repos/000000-CloudJourneyPortal/{archetypes,content,layouts,static,themes}
+Watching for config changes in /home/ubuntu/aws-repos/000000-CloudJourneyPortal/config.toml
+Start building sites … 
+hugo v0.134.2-1c74abd26070b0c12849550c974a9f3f1e7afb06+extended linux/amd64 BuildDate=2024-09-10T10:46:33Z VendorInfo=gohugoio
+
+WARN  deprecated: .Site.IsMultiLingual was deprecated in Hugo v0.124.0 and will be removed in a future release. Use hugo.IsMultilingual instead.
+
+                   | EN | VI  
+-------------------+----+-----
+  Pages            | 26 | 25  
+  Paginator pages  |  0 |  0  
+  Non-page files   |  0 |  0  
+  Static files     | 98 | 98  
+  Processed images |  0 |  0  
+  Aliases          |  1 |  0  
+  Cleaned          |  0 |  0  
+
+Built in 113 ms
+Environment: "development"
+Serving pages from disk
+Running in Fast Render Mode. For full rebuilds on change: hugo server --disableFastRender
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0) 
+Press Ctrl+C to stop
+
+Change of config file detected, rebuilding site (#1).
+2025-09-07 06:00:10.396 +0000
+WARN  deprecated: .Site.IsMultiLingual was deprecated in Hugo v0.124.0 and will be removed in a future release. Use hugo.IsMultilingual instead.
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Rebuilt in 152 ms
+
+Change detected, rebuilding site (#2).
+2025-09-07 06:03:55.897 +0000
+Source changed /1-explore/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 82 ms
+
+Change detected, rebuilding site (#3).
+2025-09-07 06:04:04.897 +0000
+Source changed /2-migrate/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 81 ms
+
+Change detected, rebuilding site (#4).
+2025-09-07 06:04:13.897 +0000
+Source changed /3-optimize/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 82 ms
+
+Change detected, rebuilding site (#5).
+2025-09-07 06:04:23.396 +0000
+Source changed /4-modernize/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 88 ms
+
+Change detected, rebuilding site (#6).
+2025-09-07 06:04:34.897 +0000
+Source changed /5-container/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 90 ms
+
+Change detected, rebuilding site (#7).
+2025-09-07 06:04:43.897 +0000
+Source changed /6-dataandanalytic/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 88 ms
+
+Change detected, rebuilding site (#8).
+2025-09-07 06:04:53.397 +0000
+Source changed /7-aimlservice/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 89 ms
+
+Change detected, rebuilding site (#9).
+2025-09-07 06:05:03.897 +0000
+Source changed /8-fcjworkforce/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 88 ms
+
+Change detected, rebuilding site (#10).
+2025-09-07 06:06:08.897 +0000
+Source changed /1-explore/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 100 ms
+
+Change detected, rebuilding site (#11).
+2025-09-07 06:06:18.397 +0000
+Source changed /2-migrate/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 103 ms
+
+Change detected, rebuilding site (#12).
+2025-09-07 06:06:27.897 +0000
+Source changed /3-optimize/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 84 ms
+
+Change detected, rebuilding site (#13).
+2025-09-07 06:06:36.897 +0000
+Source changed /4-modernize/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 105 ms
+
+Change detected, rebuilding site (#14).
+2025-09-07 06:06:46.897 +0000
+Source changed /5-container/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 82 ms
+
+Change detected, rebuilding site (#15).
+2025-09-07 06:06:55.897 +0000
+Source changed /6-dataandanalytic/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 84 ms
+
+Change detected, rebuilding site (#16).
+2025-09-07 06:07:05.397 +0000
+Source changed /7-aimlservice/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 85 ms
+
+Change detected, rebuilding site (#17).
+2025-09-07 06:07:17.897 +0000
+Source changed /8-fcjworkforce/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 87 ms
+
+Change detected, rebuilding site (#18).
+2025-09-07 06:10:01.897 +0000
+Source changed /1-explore/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 95 ms
+
+Change detected, rebuilding site (#19).
+2025-09-07 06:10:14.397 +0000
+Source changed /1-explore/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 90 ms
+
+Change detected, rebuilding site (#20).
+2025-09-07 06:10:23.397 +0000
+Source changed /2-migrate/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 93 ms
+
+Change detected, rebuilding site (#21).
+2025-09-07 06:10:35.897 +0000
+Source changed /2-migrate/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 103 ms
+
+Change detected, rebuilding site (#22).
+2025-09-07 06:10:45.897 +0000
+Source changed /3-optimize/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 93 ms
+
+Change detected, rebuilding site (#23).
+2025-09-07 06:10:58.897 +0000
+Source changed /3-optimize/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 95 ms
+
+Change detected, rebuilding site (#24).
+2025-09-07 06:11:11.396 +0000
+Source changed /4-modernize/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 94 ms
+
+Change detected, rebuilding site (#25).
+2025-09-07 06:11:58.897 +0000
+Source changed /4-modernize/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 95 ms
+
+Change detected, rebuilding site (#26).
+2025-09-07 06:12:08.897 +0000
+Source changed /5-container/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 96 ms
+
+Change detected, rebuilding site (#27).
+2025-09-07 06:12:18.897 +0000
+Source changed /5-container/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 207 ms
+
+Change detected, rebuilding site (#28).
+2025-09-07 06:12:28.396 +0000
+Source changed /6-dataandanalytic/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 114 ms
+
+Change detected, rebuilding site (#29).
+2025-09-07 06:12:38.897 +0000
+Source changed /6-dataandanalytic/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 114 ms
+
+Change detected, rebuilding site (#30).
+2025-09-07 06:12:48.397 +0000
+Source changed /7-aimlservice/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 117 ms
+
+Change detected, rebuilding site (#31).
+2025-09-07 06:12:58.897 +0000
+Source changed /7-aimlservice/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 127 ms
+
+Change detected, rebuilding site (#32).
+2025-09-07 06:20:13.397 +0000
+Source changed /7-aimlservice/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 99 ms
+
+Change detected, rebuilding site (#33).
+2025-09-07 06:20:22.396 +0000
+Source changed /7-aimlservice/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 95 ms
+
+Change detected, rebuilding site (#34).
+2025-09-07 06:20:30.397 +0000
+Source changed /6-dataandanalytic/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 91 ms
+
+Change detected, rebuilding site (#35).
+2025-09-07 06:20:47.897 +0000
+Source changed /6-dataandanalytic/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 97 ms
+
+Change detected, rebuilding site (#36).
+2025-09-07 06:20:55.897 +0000
+Source changed /2-migrate/_index.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 93 ms
+
+Change detected, rebuilding site (#37).
+2025-09-07 06:21:06.897 +0000
+Source changed /2-migrate/_index.vi.md
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Total in 128 ms
+
+Change of config file detected, rebuilding site (#38).
+2025-09-07 06:22:12.396 +0000
+WARN  deprecated: .Site.IsMultiLingual was deprecated in Hugo v0.124.0 and will be removed in a future release. Use hugo.IsMultilingual instead.
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Rebuilt in 166 ms
+
+Change of config file detected, rebuilding site (#39).
+2025-09-07 06:23:01.897 +0000
+WARN  deprecated: .Site.IsMultiLingual was deprecated in Hugo v0.124.0 and will be removed in a future release. Use hugo.IsMultilingual instead.
+WARN  found no layout file for "webappmanifest" for kind "home": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at https://d1mefc4m0jz7l1.cloudfront.net/ (bind address 0.0.0.0)
+Rebuilt in 195 ms
+
+Change of Static files detected, rebuilding site (#40).
+2025-09-07 06:23:08.397 +0000
+Syncing /robots.txt to /

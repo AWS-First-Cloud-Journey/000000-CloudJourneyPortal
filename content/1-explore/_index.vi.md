@@ -5,9 +5,19 @@ chapter = false
 pre = "<b>1. </b>"
 +++
 
+## Xây dựng nền tảng AWS vững chắc
 
-Ở bước đầu tiên, chúng ta sẽ cùng nhau tìm hiểu cách thức khởi tạo cũng như sử dụng các dịch vụ trên nền tảng của AWS. Các bài thực hành được xếp theo thứ tự có liên quan tới nhau, 
-nếu bạn mới làm quen với điện toán đám mây, các bạn hãy làm theo thứ tự nhé.
+Bắt đầu hành trình cloud của bạn bằng việc thành thạo các dịch vụ AWS cốt lõi tạo nên xương sống của hạ tầng đám mây hiện đại. Các workshop thực hành này hướng dẫn bạn qua các tình huống thực tế, từ việc thiết lập tài khoản AWS đầu tiên đến triển khai ứng dụng sẵn sàng production.
+
+Mỗi workshop được thiết kế xoay quanh kinh nghiệm triển khai thực tế, dạy bạn không chỉ làm gì mà còn tại sao và làm thế nào để thực hiện hiệu quả. Bạn sẽ có được kiến thức nền tảng cần thiết để thiết kế, triển khai và quản lý các giải pháp AWS một cách tự tin.
+
+**Những gì bạn sẽ thành thạo:**
+- Chiến lược thiết lập tài khoản và quản lý chi phí
+- Thực hành tốt nhất về quản lý danh tính và quyền truy cập
+- Kiến trúc mạng với các mẫu thiết kế VPC
+- Triển khai và tối ưu hóa dịch vụ tính toán
+- Giải pháp lưu trữ và triển khai cơ sở dữ liệu
+- Framework giám sát và quan sát
 
 #### Nội dung
 
@@ -27,3 +37,8 @@ nếu bạn mới làm quen với điện toán đám mây, các bạn hãy làm
 - [Thiết lập hệ thống DNS hybrid tích hợp giữa _môi trường Local_ và _Amazon VPC_ với **Amazon Route53**](https://000010.awsstudygroup.com/vi/)
 - [Sử dụng **AWS CLI** trên các _Amazon EC2 (Windows/Ubuntu)_](https://000011.awsstudygroup.com/vi/)
 - [Highly Available Web Application Workshop](https://000021.awsstudygroup.com)
+
+#### Workshop sắp ra mắt
+- **AWS Well-Architected Framework** - Sắp ra mắt
+- **AWS Config for Compliance** - Sắp ra mắt  
+- **AWS Systems Manager** - Sắp ra mắt

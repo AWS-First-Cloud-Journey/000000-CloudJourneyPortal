@@ -1,24 +1,42 @@
 # Change the default theme to be use when building the site with Hugo
 theme = "hugo-theme-learn"
+baseURL = "https://cloudjourney.awsstudygroup.com/"
+relativeURLs = false
+
+# SEO Configuration
+title = "AWS Cloud Journey - Free Hands-on Workshops"
+enableRobotsTXT = true
+canonifyURLs = true
 
 # For search functionality
 [outputs]
-home = [ "HTML", "RSS", "JSON"]
+home = [ "HTML", "RSS", "JSON", "WebAppManifest"]
 
 [params]
   # Change default color scheme with a variant one. Can be "red", "blue", "green".
   themeVariant = "workshop"
   # Git hub repo link
   editURL = ""
-  description = ""
-  author = "journeyoftheaverageguy@gmail.com"
+  description = "Master AWS cloud computing with 100+ free hands-on workshops. Learn AI/ML, containers, data analytics, serverless, and more. Join 41,000+ AWS builders."
+  author = "AWS Study Group"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
   
+  # SEO and Social Media
+  [params.social]
+    facebook = "https://www.facebook.com/groups/660548818043427/"
+    
+  # Open Graph / Twitter Cards
+  [params.og]
+    title = "AWS Cloud Journey - Free Hands-on Workshops"
+    description = "Master AWS with 100+ free workshops covering AI/ML, containers, data analytics, serverless. Join 41,000+ builders."
+    image = "/images/Cloud-Journey-1.png"
+    type = "website"
+    
 [Languages]
 [Languages.en]
-title = "Hành trình đầu tiên lên Mây"
+title = "The First Cloud Journey"
 weight = 1
 languageName = "English"
 

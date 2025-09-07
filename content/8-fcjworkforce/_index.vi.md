@@ -422,3 +422,9 @@ https://pulse.aws/application/F7SJM8IP
 
 Applications will be accepted from 01-Aug-2025, to 30-Aug-2025.
 Email hướng dẫn tham gia sẽ được gửi cho các bạn sau khi thời hạn đăng ký kết thúc.
+
+#### Workshop sắp ra mắt
+- **FCJ Workforce 2025 Cohort 1** - Mở đăng ký tháng 8/2025
+- **AWS Community Builder Program** - Sắp ra mắt
+- **Career Development Workshop** - Sắp ra mắt
+- **Industry Mentorship Program** - Sắp ra mắt

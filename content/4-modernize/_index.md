@@ -6,7 +6,19 @@ chapter = false
 pre = "<b>4. </b>"
 +++
 
-In this chapter, we will start with a Monolith Java Springboot application with RDBMS and convert it into a bunch of decoupled microservices. We'll re-host the application in AWS, then refactor the application architecture to use application release automation, bounded context-based microservices, refactoring, and architecture re-architect the database, implement an event-driven system, implement authZ and authN, and create AI-driven services. Topics such as microservices security best practices are covered as a cross-cutting theme across all modules.
+## Cloud-Native Application Transformation
+
+Master the art of transforming monolithic applications into modern, scalable, cloud-native architectures. This comprehensive journey takes you from traditional application patterns to cutting-edge serverless and microservices implementations.
+
+Experience hands-on modernization of a complete Java Spring Boot application, learning to decompose monoliths, implement event-driven architectures, and leverage AWS managed services for maximum efficiency and scalability.
+
+**Modernization expertise you'll master:**
+- **Microservices Architecture**: Service decomposition and bounded contexts
+- **Serverless Computing**: Event-driven, pay-per-use application patterns
+- **API-First Design**: RESTful and GraphQL API development
+- **Event-Driven Systems**: Asynchronous messaging and workflow orchestration
+- **DevOps Integration**: CI/CD pipelines and infrastructure automation
+- **Security Modernization**: Authentication, authorization, and zero-trust patterns
 
 #### **Content**
 - [Application Migrate **Monolith**](https://000050.awsstudygroup.com)
@@ -26,4 +38,10 @@ In this chapter, we will start with a Monolith Java Springboot application with 
 - [Serverless - CI/CD with **AWS CodePipeline**](https://000084.awsstudygroup.com/)
 - [Serverless - Monitoring  **Serverless app** with **CloudWatch** and **X-Ray**](https://000085.awsstudygroup.com/)
 - [Serverless - Introduction to **AWS AppSync**](https://000086.awsstudygroup.com/)
+
+#### Upcoming Workshops
+- **AWS Lambda Layers & Extensions** - Coming Soon
+- **Event-Driven Architecture with EventBridge** - Coming Soon
+- **Serverless Patterns with CDK** - Coming Soon
+- **GraphQL APIs with AppSync** - Coming Soon
     

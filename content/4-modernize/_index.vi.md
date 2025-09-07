@@ -6,7 +6,19 @@ chapter = false
 pre = "<b>4. </b>"
 +++
 
-Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monolith Java Springboot với RDBMS và chuyển đổi nó thành một loạt các microservices được tách rời. Chúng ta sẽ lưu trữ lại ứng dụng trong AWS, sau đó cấu trúc lại kiến ​​trúc ứng dụng để sử dụng tự động hóa công đoạn phát hành ứng dụng,  microservices giới hạn (bounded context based microservices) , tái cấu trúc và kiến ​​trúc lại cơ sở dữ liệu, triển khai hệ thống điều khiển dựa trên sự kiện ( event driven system ), triển khai authZ và authN và tạo các dịch vụ do AI điều khiển. Các chủ đề như các phương pháp thực hành tốt nhất về bảo mật microservices được đề cập như một chủ đề xuyên suốt trên tất cả các mô-đun.
+## Chuyển đổi ứng dụng Cloud-Native
+
+Thành thạo nghệ thuật chuyển đổi các ứng dụng monolithic thành kiến trúc cloud-native hiện đại, có thể mở rộng. Hành trình toàn diện này đưa bạn từ các mẫu ứng dụng truyền thống đến các triển khai serverless và microservices tiên tiến.
+
+Trải nghiệm hiện đại hóa thực hành của một ứng dụng Java Spring Boot hoàn chỉnh, học cách phân tách monolith, triển khai kiến trúc hướng sự kiện và tận dụng các dịch vụ được quản lý của AWS để đạt hiệu quả và khả năng mở rộng tối đa.
+
+**Chuyên môn hiện đại hóa bạn sẽ thành thạo:**
+- **Kiến trúc Microservices**: Phân tách dịch vụ và bounded contexts
+- **Serverless Computing**: Các mẫu ứng dụng hướng sự kiện, trả theo sử dụng
+- **Thiết kế API-First**: Phát triển API RESTful và GraphQL
+- **Hệ thống hướng sự kiện**: Messaging bất đồng bộ và orchestration workflow
+- **Tích hợp DevOps**: CI/CD pipelines và tự động hóa hạ tầng
+- **Hiện đại hóa bảo mật**: Các mẫu authentication, authorization và zero-trust
 
 #### **Nội dung**
 - [Dịch chuyển ứng dụng **Monolith**](https://000050.awsstudygroup.com/vi/)
@@ -26,4 +38,9 @@ Trong chương này, chúng ta sẽ bắt đầu với một ứng dụng Monoli
 - [Serverless - CI/CD với **AWS CodePipeline**](https://000084.awsstudygroup.com/vi/)
 - [Serverless - Giám sát **Lambda** với **CloudWatch** và **X-Ray**](https://000085.awsstudygroup.com/vi/)
 - [Serverless - Giới thiệu **AWS AppSync**](https://000086.awsstudygroup.com/vi/)
-   
+
+#### Workshop sắp ra mắt
+- **AWS Lambda Layers & Extensions** - Sắp ra mắt
+- **Event-Driven Architecture với EventBridge** - Sắp ra mắt
+- **Serverless Patterns với CDK** - Sắp ra mắt
+- **GraphQL APIs với AppSync** - Sắp ra mắt

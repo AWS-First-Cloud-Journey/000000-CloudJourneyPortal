@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://cloudjourney.awsstudygroup.com/sitemap.xml
+
+# Popular pages for crawling priority
+Allow: /1-explore/
+Allow: /2-migrate/
+Allow: /3-optimize/
+Allow: /4-modernize/
+Allow: /5-container/
+Allow: /6-dataandanalytic/
+Allow: /7-aimlservice/
+Allow: /8-fcjworkforce/

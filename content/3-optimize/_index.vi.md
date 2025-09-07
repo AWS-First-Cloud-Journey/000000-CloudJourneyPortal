@@ -6,7 +6,18 @@ chapter = false
 pre = "<b>3. </b>"
 +++
 
-Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ cùng nhau thực hiện áp dụng các phương pháp thực hành tốt nhất để cải tiến hệ thống của chúng ta thông qua việc tối ưu hóa chi phí, tăng cường tính bảo mật, đảm bảo tính sẵn sàng, hiệu năng cũng như quản lý dễ dàng.
+## Thành thạo sự xuất sắc trên cloud
+
+Nâng cao các triển khai AWS của bạn lên mức xuất sắc production-grade thông qua các chiến lược tối ưu hóa toàn diện. Các workshop nâng cao này bao gồm năm trụ cột của sự xuất sắc vận hành: bảo mật, độ tin cậy, hiệu quả hiệu suất, tối ưu hóa chi phí và xuất sắc vận hành.
+
+Chuyển đổi các triển khai AWS cơ bản của bạn thành các giải pháp mạnh mẽ, có thể mở rộng và hiệu quả về chi phí đáp ứng các tiêu chuẩn doanh nghiệp. Mỗi workshop cung cấp triển khai sâu về các thực hành tốt nhất trong ngành và các mẫu kiến trúc đã được chứng minh.
+
+**Sự thành thạo tối ưu hóa bạn sẽ đạt được:**
+- **Xuất sắc vận hành**: Tự động hóa, giám sát và phản ứng sự cố
+- **Bảo mật**: Kiến trúc zero-trust, tuân thủ và bảo vệ khỏi mối đe dọa
+- **Độ tin cậy**: Tính khả dụng cao, khôi phục thảm họa và khả năng chịu lỗi
+- **Hiệu suất**: Auto-scaling, caching và tối ưu hóa tài nguyên
+- **Tối ưu chi phí**: Right-sizing, dung lượng dự trữ và phân tích chi tiêu
 
 #### **Nội dung**
 
@@ -51,4 +62,10 @@ Sau khi dịch chuyển và vận hành hệ thống trên AWS, chúng ta sẽ c
     + [Lựa chọn kích thước máy chủ phù hợp với **Amazon EC2 Resource Optimization**](https://000032.awsstudygroup.com/vi/)
     + [Trực quan hóa **Chi phí sử dụng** trên AWS](https://000034.awsstudygroup.com/vi/)
     + [Phân tích chi phí sử dụng nâng cao với **AWS Glue** và **Amazon Athena** ](https://000040.awsstudygroup.com/vi/)
+
+#### Workshop sắp ra mắt
+- **AWS Trusted Advisor Optimization** - Sắp ra mắt
+- **AWS Cost Anomaly Detection** - Sắp ra mắt
+- **AWS Compute Optimizer** - Sắp ra mắt
+- **AWS GuardDuty Security** - Sắp ra mắt
     

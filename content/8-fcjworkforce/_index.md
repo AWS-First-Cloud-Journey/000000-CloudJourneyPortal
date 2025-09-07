@@ -422,3 +422,9 @@ https://pulse.aws/application/F7SJM8IP
 
 Applications will be accepted from 01-Aug-2025, to 30-Aug-2025.
 Participation guidance emails will be sent after the registration deadline.
+
+#### Upcoming Workshops
+- **FCJ Workforce 2025 Cohort 1** - Registration Opens August 2025
+- **AWS Community Builder Program** - Coming Soon
+- **Career Development Workshop** - Coming Soon
+- **Industry Mentorship Program** - Coming Soon
